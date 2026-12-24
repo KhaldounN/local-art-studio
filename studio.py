@@ -13,6 +13,8 @@ Run it with the studio's own Python:  .venv\\Scripts\\python.exe studio.py ...
 """
 import json, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # ComfyUI's own Python does not add this folder by itself
+
 from studio import config
 from studio.recipes import LICENCES, RECIPES, installed
 

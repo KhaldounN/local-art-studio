@@ -132,6 +132,7 @@ figcaption .file{display:block}
     <button class="main" id="startBtn" type="button" disabled>Start drawing</button>
   </section>
   <p class="msg" id="runMsg" role="status" hidden></p>
+  <p class="msg bad" id="installMsg" role="alert" hidden></p>
 
   <section class="panel" id="results" aria-labelledby="resTitle" hidden>
     <div class="ghead">
@@ -626,6 +627,8 @@ addEventListener('hashchange', () => {
   try { setup = await api('/api/setup'); }
   catch (e) { setText($('runState'), 'The studio is not answering'); setText($('runDetail'), 'Start it again with open-studio.bat, then reload this page.'); return; }
   $('project').append(...setup.projects.map(p => el('option', {value: p.key, textContent: p.name + (p.problem ? ' (not on this computer)' : p.for_sale ? ' (may be sold)' : '')})));
+  if (!setup.comfy_found) { $('installMsg').hidden = false; $('installMsg').textContent = 'The studio is not installed yet, so it cannot draw. Close this page, double-click install.bat in the studio folder, then open the page again.'; }
+  else if (!setup.models.some(m => m.installed)) { $('installMsg').hidden = false; $('installMsg').textContent = 'No model is installed yet, so the studio cannot draw. Double-click install.bat in the studio folder to download the models.'; }
   const first = setup.projects.find(p => !p.problem);
   if (first) $('project').value = first.key;
   addItem(); onProject(); onMode();

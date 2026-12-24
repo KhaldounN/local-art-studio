@@ -160,7 +160,8 @@ def setup():
         projects.append({'key': name, 'name': str(p.get('name') or name), 'for_sale': bool(p.get('for_sale')),
                          'default_model': str(p.get('default_model') or 'dreamshaper'), 'styles': sorted(styles),
                          'problem': project_problem(name)})
-    return {'models': models, 'projects': projects, 'kinds': sorted(KINDS), 'shown_done': SHOWN_DONE}
+    return {'models': models, 'projects': projects, 'kinds': sorted(KINDS), 'shown_done': SHOWN_DONE,
+            'comfy_found': config.COMFY_FOUND}
 
 
 def result(rid):

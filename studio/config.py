@@ -2,10 +2,31 @@
 import json, os
 
 STUDIO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the studio folder (where studio.py is)
-# ComfyUI (the drawing engine): the folder of the Windows portable build, the one that holds "python_embeded" and
-# "ComfyUI". Set the environment variable COMFYUI_DIR to your own folder; without it the path below is used.
-# setup/download-models.bat reads the same value, so there is one place to change.
-COMFY = os.environ.get('COMFYUI_DIR') or r'F:\StableDiffusion\ComfyUI_windows_portable'
+
+
+def _find_comfy():
+    """ComfyUI (the drawing engine): the folder of the Windows portable build, the one that holds "python_embeded"
+    and "ComfyUI". Looked for in this order:
+      1. the environment variable COMFYUI_DIR
+      2. ComfyUI_windows_portable inside the studio folder (where install.bat puts it)
+      3. the folder written in comfyui-folder.txt in the studio folder (install.bat writes it for a ComfyUI elsewhere)
+      4. the author's own folder (so the author's computer needs no setting)
+    setup/download-models.bat asks "studio.py comfy" for the same answer, so there is one place to change."""
+    local = os.path.join(STUDIO, 'ComfyUI_windows_portable')
+    noted = ''
+    try:
+        with open(os.path.join(STUDIO, 'comfyui-folder.txt'), encoding='utf-8-sig') as f:
+            noted = f.read().strip()
+    except OSError:
+        pass
+    for folder in (os.environ.get('COMFYUI_DIR'), local, noted):
+        if folder and os.path.exists(os.path.join(folder, 'python_embeded')):
+            return folder
+    return os.environ.get('COMFYUI_DIR') or noted or r'F:\StableDiffusion\ComfyUI_windows_portable'
+
+
+COMFY = _find_comfy()
+COMFY_FOUND = os.path.exists(os.path.join(COMFY, 'python_embeded', 'python.exe'))  # False: run install.bat first
 MODELS = os.path.join(COMFY, 'ComfyUI', 'models')
 SERVER = 'http://127.0.0.1:8188'
 

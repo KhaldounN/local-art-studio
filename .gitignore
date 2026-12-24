@@ -26,3 +26,8 @@ setup/start-after-sounds.ps1
 
 # Pictures drawn for the demo project
 demo-output/
+
+# Put here by install.bat: ComfyUI itself, its downloads, and a note of where another ComfyUI is
+ComfyUI_windows_portable/
+downloads/
+comfyui-folder.txt
