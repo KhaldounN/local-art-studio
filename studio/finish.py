@@ -26,6 +26,7 @@ def cutout(img):
         with tempfile.TemporaryDirectory() as tmp:
             src = os.path.join(tmp, 'in.png')
             img.convert('RGB').save(src)
+            comfy.start()  # after a restart every picture may already be drawn, so nothing has started ComfyUI yet
             return comfy.cutout(src)
     except Exception as e:  # noqa: BLE001
         print('  BiRefNet failed, using the colour cut-out:', str(e)[:300], flush=True)
