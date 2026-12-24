@@ -1,0 +1,288 @@
+{
+ "project": "khal-amity",
+ "title": "Enemies reimagined from the First Rain story: 13 enemies x 3 designs (looks 52-54, FLUX.2 klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "sprite-on-white",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-skitter-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12000,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a small fast six-legged mite with a flat oval shell, many thin legs spread out, tiny red eyes. It is the Dustmite. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-skitter-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12001,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a tiny round pebble-like crab with a salt-white crust on its back and four short pointed legs. It is the Dustmite. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-skitter-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12002,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a small flat wriggling grub with frilled edges and a ring of glowing pores along its back. It is the Dustmite. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-strider-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12010,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a long-legged ant soldier with a big rust-red abdomen and an acid gland at its tail, four long legs. It is the Dust Walker. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-strider-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12011,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a squat armoured scorpion-like crab with grey stone plates and a short spitting tube on its back. It is the Dust Walker. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-strider-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12012,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a walker with three thick legs around a round body and a glowing green spout on top. It is the Dust Walker. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-hornet-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12020,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a desert wasp with long amber wings spread wide and a striped sand-yellow and black body. It is the Sand Wasp. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-hornet-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12021,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a dragonfly-like flyer with four thin crystal-white salt wings and a long segmented body. It is the Sand Wasp. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-hornet-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12022,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a flying manta-moth with dusty fluttering wings covered in eye spots. It is the Sand Wasp. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-bulwark-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12030,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a huge beetle with a heavy domed shell crusted in white salt crystals, short strong legs. It is the Saltback. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-bulwark-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12031,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a giant armadillo-like creature covered in overlapping slabs of white salt. It is the Saltback. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-bulwark-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12032,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a turtle-like creature with a back of jagged pink and white salt crystal spikes. It is the Saltback. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-leech-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12040,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a mole-cricket insect with big digging claws at the front and a segmented brown body. It is the Sapper. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-leech-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12041,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a long ringed grey sandworm with a spiral drill-like mouth at its head. It is the Sapper. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-leech-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12042,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a burrowing creature with a wide shovel-shaped head and loose sand spilling off its back. It is the Sapper. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-mender-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12050,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a slender ant with a swollen see-through abdomen full of glowing green water. It is the Water Carrier. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-mender-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12051,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a long-legged crab carrying a round glassy water bladder on its back, glowing soft green. It is the Water Carrier. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-mender-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12052,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a jellyfish-like creature walking on thin legs, its round see-through body full of glowing green water. It is the Water Carrier. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-brood-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12060,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a fat swollen termite queen with a huge pale egg-filled abdomen and a small head. It is the Brood Sac. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-brood-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12061,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a big round sac-shaped crab with small dark shapes visible through its stretched pale skin. It is the Brood Sac. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-brood-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12062,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a pulsing egg bag on short legs, veined skin with little creatures pressing out from inside. It is the Brood Sac. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-crawler-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12070,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a bombardier beetle with a long raised acid cannon tail curled forward over its body. It is the Spitter. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-crawler-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12071,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a giant snail-like creature with a stone shell and a long tube that spits acid. It is the Spitter. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-crawler-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12072,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a creature with a big yellow-green acid bulb on its back and a long nozzle-like neck dripping acid. It is the Spitter. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-juggernaut-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12080,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a massive rhinoceros beetle with thick cracked brown armour plates and one big horn. It is the Rockhide. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-juggernaut-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12081,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a giant walking boulder creature with heavy stone slab armour and short stumpy legs. It is the Rockhide. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-juggernaut-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12082,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a huge armoured tortoise-like creature with a back like a cracked rock fortress, red glow in the cracks. It is the Rockhide. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-ravager-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12090,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a fast armoured hunting spider with long legs and big fangs. It is the Sand Hound. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-ravager-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12091,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a lean four-legged hound-like hunter with sand-coloured plate armour and a long jaw. It is the Sand Hound. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-ravager-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12092,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a sleek centipede hunter with many legs and sharp mandibles, dusty red armour. It is the Sand Hound. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-wyvern-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12100,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a giant armoured flying beetle with its hard wing cases open and wide brown wings spread. It is the Sky Ray. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-wyvern-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12101,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a huge flat manta ray shaped flyer with armoured salt-white wings spread wide. It is the Sky Ray. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-wyvern-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12102,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a giant sky ray with wide translucent purple wings and long trailing tendrils. It is the Sky Ray. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-behemoth-52",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12110,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: a giant stag beetle with enormous bone-white crushing mandibles and a heavy body. It is the Dune Crusher. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-behemoth-53",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12111,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a huge beast like a living mammoth skeleton, heavy bone plates and two great curved tusks. It is the Dune Crusher. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-behemoth-54",
+   "kind": "sprite",
+   "size": 768,
+   "seed": 12112,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a massive crusher with a wide bone shield for a head, two great tusks and a ridged bone back. It is the Dune Crusher. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature"
+  },
+  {
+   "name": "pick-colossus-52",
+   "kind": "sprite",
+   "size": 1024,
+   "seed": 12120,
+   "prompt": "an alien desert insect of the Thirst hive, dusty sand-brown, rust and crimson chitin with small breathing pores: an enormous hive queen insect, a mountain of dark armour with a glowing crimson core in its back. It is the Deep Drinker. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature",
+   "big": true
+  },
+  {
+   "name": "pick-colossus-53",
+   "kind": "sprite",
+   "size": 1024,
+   "seed": 12121,
+   "prompt": "an alien hive creature of the Thirst crusted in white salt and grey stone from dried lake beds: a colossal crab-like nest guardian with a huge stone shell, water dripping from its cracks, a crimson glow. It is the Deep Drinker. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature",
+   "big": true
+  },
+  {
+   "name": "pick-colossus-54",
+   "kind": "sprite",
+   "size": 1024,
+   "seed": 12122,
+   "prompt": "a strange alien hive creature of the Thirst, soft purple and crimson skin with glowing orange breathing pores: a gigantic leviathan with a swollen water-filled back glowing crimson inside and many thick legs. It is the Deep Drinker. seen from directly above, looking straight down on its back, the head points to the right, the whole body in view, one single creature",
+   "big": true
+  }
+ ]
+}

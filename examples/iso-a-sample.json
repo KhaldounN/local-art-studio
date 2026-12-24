@@ -1,0 +1,56 @@
+{
+ "project": "khal-amity",
+ "title": "Diamond view SAMPLE: ARC, gun base, pine, Dustmite sheet, hero sheet (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-core-sample",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13000,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the ARC, the colony's heart: a gigantic fortified machine that pumps water up from deep underground to make rain clouds. A huge hexagonal armoured fortress with thick sloped walls, a tall central condenser tower with pipes, water tanks and big steam vents on top letting out white cloud vapour, glowing cyan water lines running through it, and six round empty gun mounts, one on each corner of the hexagon (no guns on them). colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-gatling-sample",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13005,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the round armoured base of a gun turret: a low armoured drum on a heavy platform with an empty round gun mount on top (no gun: the gun is drawn separately). colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-pine-sample",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13014,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a real pine tree from Earth, tall and dark green with layered conifer branches, growing straight out of the sand. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-skitter-sample",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13019,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a small fast scuttling alien hunter with six thin clawed legs, about the size of a dog. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "other-architect-sample",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13032,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. the hero: a raccoon engineer standing on its hind legs, wearing light armour and a tool belt, with a backpack of gear and a small cyan-glowing tool in its paw, friendly and brave. warm brown and grey fur, steel-teal armour with cyan lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "project": "khal-amity",
+ "title": "First Rain story show: two scenes redrawn (one picture; a living beast, no tanks)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "retries": 0,
+ "items": [
+  {
+   "name": "story-first-drops",
+   "kind": "scene",
+   "size": [
+    960,
+    544
+   ],
+   "style": "story",
+   "seed": 9109,
+   "prompt": "one single full picture, not a comic and not split into panels: an extreme close-up at dawn of tiny drops of dew running down one cold silver metal coil and falling into an almost empty round glass water tank below it, soft golden morning light, a dry desert in the far background"
+  },
+  {
+   "name": "story-deep-drinker",
+   "kind": "scene",
+   "size": [
+    960,
+    544
+   ],
+   "style": "story",
+   "seed": 9115,
+   "prompt": "a colossal living alien beast, an animal not a machine, bursting up out of the desert ground on four thick legs, a mountain of crimson and purple chitin armour swollen with water, huge jaws, a glowing red core in its back, sand and rocks falling around it; far in front of it, tiny for scale, one small raccoon in an exoskeleton and a tall rain machine of cold silver coils rising like metal trees above four big round glass water tanks; no vehicles, no tanks, no soldiers"
+  }
+ ]
+}

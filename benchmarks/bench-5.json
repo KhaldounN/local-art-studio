@@ -1,0 +1,20 @@
+{
+  "project": "khal-amity",
+  "title": "Model test: the same 5 things on all 4 models",
+  "mode": "compare",
+  "models": ["dreamshaper", "zimage", "klein", "schnell"],
+  "count": 1,
+  "retries": 0,
+  "items": [
+    {"name": "bench-monster", "kind": "sprite", "style": "sprite-on-white", "seed": 501,
+     "prompt": "a small fast alien hunter monster with six thin clawed legs and a glowing orange back, seen from straight above"},
+    {"name": "bench-building", "kind": "sprite", "style": "sprite-on-white", "seed": 502,
+     "prompt": "a power reactor building, a round armoured dome with a glowing green energy core in the middle and four cooling vents, seen from straight above"},
+    {"name": "bench-tree", "kind": "sprite", "style": "sprite-on-white", "seed": 503,
+     "prompt": "one single desert acacia tree, a wide flat umbrella-shaped canopy of small green leaves, seen from straight above"},
+    {"name": "bench-tile", "kind": "tile", "style": "desert-tile", "seed": 504,
+     "prompt": "dry orange desert sand with small pebbles and soft wind ripples"},
+    {"name": "bench-effect", "kind": "fx", "style": "fx-on-black", "seed": 505,
+     "prompt": "a round cartoon explosion, a burst of orange and yellow fire with dark smoke puffs at the edges"}
+  ]
+}

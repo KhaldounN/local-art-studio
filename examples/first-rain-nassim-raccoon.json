@@ -1,0 +1,22 @@
+{
+ "project": "khal-amity",
+ "title": "First Rain story show: Nassim redrawn as a clear raccoon",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "retries": 0,
+ "items": [
+  {
+   "name": "story-nassim",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "seed": 9106,
+   "prompt": "character portrait of a raccoon (clearly a raccoon: a grey-brown furry face with a black bandit mask around the eyes, small round ears, a striped ringed tail) standing upright like a person, wearing a sleek sand-coloured exoskeleton building suit with a round glass helmet visor pushed open, small jets on the back and a welding torch on one arm, holding up a tiny glass bead with one drop of water inside on a cord around the neck, determined eyes, cave light"
+  }
+ ]
+}

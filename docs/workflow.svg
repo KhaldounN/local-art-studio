@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" width="900" height="760" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <title id="t">How Local Art Studio works</title>
+  <desc id="d">Nine steps. 1: you write a request. 2: it waits in the queue. 3: ComfyUI draws each picture, one model at a time. 4: BiRefNet cuts out the background of sprites. 5: automatic checks; a picture that fails is drawn again with a new seed. 6: every picture is recorded in a catalogue, and a picture that still fails after the last try is kept and marked "needs a look". 7: a results page shows the pictures side by side. 8: you pick the best ones. 9: they go into the game.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#5d646e"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a23b3b"/></marker>
+  </defs>
+  <rect width="900" height="760" rx="16" fill="#f6f4f0"/>
+  <text x="20" y="50" font-size="28" font-weight="700" fill="#1d2127">How Local Art Studio works</text>
+  <text x="880" y="50" text-anchor="end" font-size="17" fill="#5d646e">All of it runs on your own computer</text>
+  <g transform="translate(20,90)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Write a request</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">In the web page,</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">or as a JSON file</text>
+  </g>
+  <g transform="translate(320,90)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Queue</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">Requests wait in line,</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">oldest first</text>
+  </g>
+  <g transform="translate(620,90)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Draw</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">ComfyUI draws it,</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">one model at a time</text>
+  </g>
+  <g transform="translate(620,300)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Cut out</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">BiRefNet removes the</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">background of sprites</text>
+  </g>
+  <g transform="translate(320,300)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">5</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Check</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">Blank? Cut off? In</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">pieces? Optional:</text>
+    <text x="16" y="118" font-size="18" fill="#4a515b">right animal? (CLIP)</text>
+  </g>
+  <g transform="translate(20,300)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">6</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Catalogue</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">Prompt, model and seed</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">saved. Still failing?</text>
+    <text x="16" y="118" font-size="18" fill="#4a515b">Marked: needs a look</text>
+  </g>
+  <g transform="translate(20,510)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">7</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Results page</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">Pictures side by side,</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">one row per item</text>
+  </g>
+  <g transform="translate(320,510)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">8</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">You pick</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">Choose the best,</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">ask for redraws</text>
+  </g>
+  <g transform="translate(620,510)">
+    <rect width="260" height="134" rx="12" fill="#ffffff" stroke="#cfc9be" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#b5562a"/>
+    <text x="30" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">9</text>
+    <text x="56" y="39" font-size="22" font-weight="700" fill="#1d2127">Into the game</text>
+    <text x="16" y="70" font-size="18" fill="#4a515b">Sprites, tiles, scenes,</text>
+    <text x="16" y="94" font-size="18" fill="#4a515b">or on to image-to-3D</text>
+  </g>
+  <path d="M284 157H316" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M584 157H616" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M750 228V296" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M616 367H584" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M316 367H284" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M150 438V506" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M284 577H316" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M584 577H616" stroke="#5d646e" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M450 296V272Q450 262 460 262H670Q680 262 680 252V230" stroke="#a23b3b" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#r)"/>
+  <text x="436" y="268" text-anchor="end" font-size="17" font-weight="600" fill="#a23b3b">fails a check: drawn again, new seed</text>
+  <line x1="20" y1="672" x2="880" y2="672" stroke="#cfc9be" stroke-width="2"/>
+  <text x="20" y="704" font-size="18" fill="#1d2127"><tspan font-weight="700">Small hardware:</tspan> a 6 GB graphics card · no cloud · no cost per picture</text>
+  <text x="20" y="734" font-size="18" fill="#1d2127"><tspan font-weight="700">Modes:</tspan> single · compare (several models) · chain (draft, then finish)</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+ "project": "khal-amity",
+ "title": "Boulders as giant Wadi Rum mountains, from your satellite photo's rock shapes (DreamShaper, looks 58-60)",
+ "mode": "single",
+ "models": ["dreamshaper"],
+ "style": "sprite-on-white",
+ "retries": 1,
+ "items": [
+  {"name": "pick-boulder-58", "kind": "sprite", "big": true, "init": "art-incoming/sd/init/wadirum/rock-1.png", "denoise": 0.8, "seed": 15801,
+   "prompt": "(a giant sandstone mountain seen from high above:1.4), (towering sheer cliffs and a rounded summit:1.3), Wadi Rum jebel, warm red-orange and tan sandstone, sunlit top, cliffs in deep brown shade, deep eroded canyons, looks very tall and massive",
+   "negative": "small rock, pebble, boulder on sand, flat, blurry, photo, grey stone, snow, green, plants, buildings, several separate rocks"},
+  {"name": "pick-boulder-59", "kind": "sprite", "big": true, "init": "art-incoming/sd/init/wadirum/rock-2.png", "denoise": 0.8, "seed": 15902,
+   "prompt": "(a huge mountain range of red sandstone seen from high above:1.4), (tall cliff walls and deep canyons between rounded peaks:1.3), Wadi Rum desert, layered orange and cream rock bands, bright sunlit tops and dark shaded gorges, massive and tall",
+   "negative": "small rock, pebble, boulder on sand, flat, blurry, photo, grey stone, snow, green, plants, buildings, several separate rocks"},
+  {"name": "pick-boulder-60", "kind": "sprite", "big": true, "init": "art-incoming/sd/init/wadirum/rock-3.png", "denoise": 0.8, "seed": 16003,
+   "prompt": "(a giant flat-topped desert mesa seen from high above:1.4), (vertical cliffs on every side:1.3), Wadi Rum sandstone, red and tan with a sunlit top, eroded gullies cutting into the cliffs, deep shadows, looks like a huge mountain",
+   "negative": "small rock, pebble, boulder on sand, flat, blurry, photo, grey stone, snow, green, plants, buildings, several separate rocks"}
+ ]
+}

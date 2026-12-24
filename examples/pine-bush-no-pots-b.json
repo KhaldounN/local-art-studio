@@ -1,0 +1,18 @@
+{
+ "project": "khal-amity",
+ "title": "Pine 43 and bush 43 again, without flower pots: 2 variations (FLUX.2 klein, looks 50-51)",
+ "mode": "single",
+ "models": ["klein"],
+ "style": "sprite-on-white",
+ "retries": 2,
+ "items": [
+  {"name": "pick-pine-50", "kind": "sprite", "init": "public/assets/sprites-png/tree-pine.png", "denoise": 0.75, "seed": 8501,
+   "prompt": "one round barrel cactus growing directly out of bare desert sand, seen from directly above: a ribbed green dome with small pale spines and a ring of pink flowers on top, nothing around it but a little sand"},
+  {"name": "pick-bush-50", "kind": "sprite", "init": "public/assets/sprites-png/bush-1.png", "denoise": 0.75, "seed": 8502,
+   "prompt": "one dry desert scrub bush growing directly out of bare desert sand, seen from directly above: a round tangle of dusty sage-green and straw-yellow twigs with small grey-green leaves"},
+  {"name": "pick-pine-51", "kind": "sprite", "init": "public/assets/sprites-png/tree-pine.png", "denoise": 0.85, "seed": 8611,
+   "prompt": "a cluster of three small round cacti growing from one patch of sand, seen from directly above, green ribbed domes with white spines, one has a pink flower, no container of any kind"},
+  {"name": "pick-bush-51", "kind": "sprite", "init": "public/assets/sprites-png/bush-1.png", "denoise": 0.85, "seed": 8612,
+   "prompt": "a low spreading desert saltbush seen from directly above, silvery blue-green leaves on dry woody twigs, a few tiny yellow flowers, rooted in sand, no container of any kind"}
+ ]
+}

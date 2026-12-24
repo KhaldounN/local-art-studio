@@ -1,0 +1,52 @@
+{
+ "project": "khal-amity",
+ "title": "Hero design 41 (owner pick): 4 five-angle turnaround sheets for the diamond view (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "other-architect-42",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17500,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME character drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Identical size, colours and details in every view. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: armoured engineer gear with a sealed helmet, a robotic tool arm over one shoulder and a small hovering helper drone. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 facing the viewer (we see the face), 2 facing the lower right, 3 facing right (side view), 4 facing the upper right (we see the back and right side), 5 facing away (we see the back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "other-architect-43",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17507,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME character drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Identical size, colours and details in every view. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: armoured engineer gear with a sealed helmet, a robotic tool arm over one shoulder and a small hovering helper drone. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 facing the viewer (we see the face), 2 facing the lower right, 3 facing right (side view), 4 facing the upper right (we see the back and right side), 5 facing away (we see the back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "other-architect-44",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17514,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME character drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Identical size, colours and details in every view. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: armoured engineer gear with a sealed helmet, a robotic tool arm over one shoulder and a small hovering helper drone. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 facing the viewer (we see the face), 2 facing the lower right, 3 facing right (side view), 4 facing the upper right (we see the back and right side), 5 facing away (we see the back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "other-architect-45",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17521,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME character drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Identical size, colours and details in every view. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: armoured engineer gear with a sealed helmet, a robotic tool arm over one shoulder and a small hovering helper drone. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 facing the viewer (we see the face), 2 facing the lower right, 3 facing right (side view), 4 facing the upper right (we see the back and right side), 5 facing away (we see the back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  }
+ ]
+}

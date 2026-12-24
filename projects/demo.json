@@ -1,0 +1,23 @@
+{
+  "name": "Demo",
+  "root": "demo-output",
+  "raw": "raw",
+  "processed": "processed",
+  "rejected": "rejected",
+  "archive": "archive",
+  "catalogue": "catalogue.jsonl",
+  "for_sale": true,
+  "default_model": "zimage",
+  "retries": 2,
+  "styles": {
+    "cartoon-sprite": {
+      "prefix": "2D cartoon game art, bold dark outlines, clean simple shapes, soft cel shading, one single object, isolated on a plain white background",
+      "negative": "photo, realistic, text, watermark, frame, border, cropped, cut off, multiple objects"
+    },
+    "painted-scene": {
+      "prefix": "hand-painted game illustration, rich colours, soft light, detailed background",
+      "negative": "photo, text, watermark, frame, border"
+    }
+  },
+  "checks": {}
+}

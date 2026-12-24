@@ -1,0 +1,112 @@
+{
+ "project": "khal-amity",
+ "title": "Diamond view: painted turret heads, 5 angles each (ARC minigun, Gatling, Ion Lance, Flak, Artillery) (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-turret-minigun-1",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17000,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. a compact rotary minigun turret: a small armoured swivel housing with a six-barrel spinning gun and an ammo drum. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-minigun-2",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17001,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. a compact rotary minigun turret: a small armoured swivel housing with a six-barrel spinning gun and an ammo drum. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-gatling-1",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17002,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. a gatling gun turret: a round armoured swivel housing with twin rotary gun barrels and ammunition belts. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-gatling-2",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17003,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. a gatling gun turret: a round armoured swivel housing with twin rotary gun barrels and ammunition belts. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-lance-1",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17004,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. an energy cannon turret: an armoured swivel housing with one long emitter barrel ringed with magenta glowing coils. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-lance-2",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17005,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. an energy cannon turret: an armoured swivel housing with one long emitter barrel ringed with magenta glowing coils. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-flak-1",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17006,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. an anti-air flak turret: an armoured swivel housing with four short upward-angled autocannon barrels. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-flak-2",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17007,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. an anti-air flak turret: an armoured swivel housing with four short upward-angled autocannon barrels. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-artillery-1",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17008,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. a long range artillery turret: a heavy armoured gun house with one very long thick cannon barrel and a muzzle brake. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-turret-artillery-2",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 17009,
+   "prompt": "A turnaround sprite sheet for a video game: the SAME gun turret drawn five times in one row, small enough that each view fits inside its own fifth of the picture with a wide empty white gap between views. Only the turning turret head, no base, no tower, no ground. a long range artillery turret: a heavy armoured gun house with one very long thick cannon barrel and a muzzle brake. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right the barrel points: 1 toward the viewer, 2 toward the lower right, 3 to the right (side view), 4 toward the upper right, 5 away from the viewer. Plain pure white background, no shadows, no text, no numbers, no frames."
+  }
+ ]
+}

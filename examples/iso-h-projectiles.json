@@ -1,0 +1,152 @@
+{
+ "project": "khal-amity",
+ "title": "Projectiles: 4 new looks each + a new rocket row (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "vfx-bullet-gatling-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16200,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small glowing yellow tracer bullet streak flying right, a classic look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-bullet-gatling-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16201,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small glowing yellow tracer bullet streak flying right, a sleek high-tech science fiction look with thin light lines, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-bullet-gatling-10",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16202,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small glowing yellow tracer bullet streak flying right, a chunky bold cartoon look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-bullet-gatling-11",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16203,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small glowing yellow tracer bullet streak flying right, a hot glowing energy look with a long bright trail, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-mortar-shell-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16204,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small round dark mortar shell with a glowing orange fuse, a classic look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-mortar-shell-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16205,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small round dark mortar shell with a glowing orange fuse, a sleek high-tech science fiction look with thin light lines, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-mortar-shell-10",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16206,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small round dark mortar shell with a glowing orange fuse, a chunky bold cartoon look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-mortar-shell-11",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16207,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small round dark mortar shell with a glowing orange fuse, a hot glowing energy look with a long bright trail, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-strider-plasma-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16208,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson alien plasma bolt with a bright core and a short trail, flying right, a classic look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-strider-plasma-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16209,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson alien plasma bolt with a bright core and a short trail, flying right, a sleek high-tech science fiction look with thin light lines, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-strider-plasma-10",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16210,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson alien plasma bolt with a bright core and a short trail, flying right, a chunky bold cartoon look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-strider-plasma-11",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16211,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson alien plasma bolt with a bright core and a short trail, flying right, a hot glowing energy look with a long bright trail, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-colossus-shell-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16212,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big crimson alien bone shell projectile with an orange fiery trail, flying right, a classic look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-colossus-shell-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16213,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big crimson alien bone shell projectile with an orange fiery trail, flying right, a sleek high-tech science fiction look with thin light lines, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-colossus-shell-10",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16214,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big crimson alien bone shell projectile with an orange fiery trail, flying right, a chunky bold cartoon look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-colossus-shell-11",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16215,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big crimson alien bone shell projectile with an orange fiery trail, flying right, a hot glowing energy look with a long bright trail, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-missile-1",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16216,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a sci-fi missile rocket with a steel-teal body and fins, flying right, a bright orange exhaust flame and a short white smoke trail, a classic look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-missile-2",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16217,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a sci-fi missile rocket with a steel-teal body and fins, flying right, a bright orange exhaust flame and a short white smoke trail, a sleek high-tech science fiction look with thin light lines, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-missile-3",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16218,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a sci-fi missile rocket with a steel-teal body and fins, flying right, a bright orange exhaust flame and a short white smoke trail, a chunky bold cartoon look, seen from above at a three-quarter angle"
+  },
+  {
+   "name": "vfx-missile-4",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16219,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a sci-fi missile rocket with a steel-teal body and fins, flying right, a bright orange exhaust flame and a short white smoke trail, a hot glowing energy look with a long bright trail, seen from above at a three-quarter angle"
+  }
+ ]
+}

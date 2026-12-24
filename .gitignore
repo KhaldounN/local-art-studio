@@ -1,0 +1,28 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded AI models (large; fetched by setup/download-models.bat)
+models/
+
+# Run-time state: queue, logs, status
+logs/
+requests/
+status.json
+
+# Your own projects stay on your computer; only the demo project is part of the repository
+projects/*.json
+!projects/demo.json
+
+# Markers written by setup/download-models.bat, and the author's own one-off helper scripts
+setup/*.done
+setup/*.failed
+setup/run-story-art-after-bench.bat
+setup/start-after-sounds.ps1
+
+# Backup copies
+*.bak-*
+
+# Pictures drawn for the demo project
+demo-output/

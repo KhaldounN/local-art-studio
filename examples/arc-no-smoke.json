@@ -1,0 +1,52 @@
+{
+ "project": "khal-amity",
+ "title": "The ARC without smoke on its tower (4 looks, from the installed ARC) (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-core-85",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 15000,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A square armoured fortress seen at a classic isometric real-time strategy angle: thick steel-teal walls with glowing cyan light strips, a round empty turret ring on each corner. Inside the walls stands the ARC water machine: a tall round metal condenser tower with pipes, round water tanks and boxes around it. The top of the tower is closed with a flat round metal cap; clear empty background above it, no steam, no smoke, no vapour, no clouds. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow",
+   "init": "art-incoming/sd/fullres/pick-core-61-r1.png",
+   "denoise": 0.45
+  },
+  {
+   "name": "pick-core-86",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 15001,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A square armoured fortress seen at a classic isometric real-time strategy angle: thick steel-teal walls with glowing cyan light strips, a round empty turret ring on each corner. Inside the walls stands the ARC water machine: a tall round metal condenser tower with pipes, round water tanks and boxes around it. The top of the tower is closed with a flat round metal cap; clear empty background above it, no steam, no smoke, no vapour, no clouds. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow",
+   "init": "art-incoming/sd/fullres/pick-core-61-r1.png",
+   "denoise": 0.55
+  },
+  {
+   "name": "pick-core-87",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 15002,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A square armoured fortress seen at a classic isometric real-time strategy angle: thick steel-teal walls with glowing cyan light strips, a round empty turret ring on each corner. Inside the walls stands the ARC water machine: a tall round metal condenser tower with pipes, round water tanks and boxes around it. The top of the tower is closed with a flat round metal cap; clear empty background above it, no steam, no smoke, no vapour, no clouds. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow",
+   "init": "art-incoming/sd/fullres/pick-core-61-r1.png",
+   "denoise": 0.55
+  },
+  {
+   "name": "pick-core-88",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 15003,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A square armoured fortress seen at a classic isometric real-time strategy angle: thick steel-teal walls with glowing cyan light strips, a round empty turret ring on each corner. Inside the walls stands the ARC water machine: a tall round metal condenser tower with pipes, round water tanks and boxes around it. The top of the tower is closed with a flat round metal cap; clear empty background above it, no steam, no smoke, no vapour, no clouds. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow",
+   "init": "art-incoming/sd/fullres/pick-core-61-r1.png",
+   "denoise": 0.65
+  }
+ ]
+}

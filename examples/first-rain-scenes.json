@@ -1,0 +1,253 @@
+{
+ "project": "khal-amity",
+ "title": "First Rain story show: 22 scenes (FLUX.2 klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "retries": 0,
+ "items": [
+  {
+   "name": "story-green-world",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "the green years: a peaceful town of raccoon people on wooden stilt houses over a clear blue lake, small fishing boats, rice fields and green forested hills, warm morning sun",
+   "seed": 9000
+  },
+  {
+   "name": "story-the-fall",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "night sky full of glowing red stones falling like shooting stars over a lake town on stilts, raccoon people looking up from the boardwalks, red light on the water",
+   "seed": 9001
+  },
+  {
+   "name": "story-dry-world",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a huge dried-up lake bed turned to cracked salt and orange sand dunes, the ruins of old wooden stilt houses standing in the sand, dead trees, harsh sun, no water anywhere",
+   "seed": 9002
+  },
+  {
+   "name": "story-the-hollow",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a vast cave town inside a mountain lit by glowing amber crystals, moss farms on the rock walls, raccoon families, small raccoon children drawing long blue lines of rain on the cave wall with chalk",
+   "seed": 9003
+  },
+  {
+   "name": "story-the-arc-hangar",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "inside a giant cave workshop, raccoon engineers finishing a tall rain machine of cold silver coils rising like metal trees above four big round glass water tanks, sparks, scaffolding, warm crystal light, a landing pod beside it",
+   "seed": 9004
+  },
+  {
+   "name": "story-thirst-nest",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "deep underground, a dark lake in a vast cave, hundreds of glowing pale eggs floating in the black water, crimson insect-like hive creatures with armoured shells crawling on the rocks around it, eerie red light",
+   "seed": 9005
+  },
+  {
+   "name": "story-nassim",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "character portrait of a small anthropomorphic raccoon engineer in a sleek sand-coloured exoskeleton building suit with a round glass helmet visor, small jets on the back and a welding torch on one arm, holding up a tiny glass bead with one drop of water inside on a cord around the neck, determined eyes, cave light",
+   "seed": 9006
+  },
+  {
+   "name": "story-tamsin",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "character portrait of a very old grey raccoon woman with a shawl, sitting at an old brass radio with headphones in a cave, many raccoons gathered quietly behind her listening, warm lamp light",
+   "seed": 9007
+  },
+  {
+   "name": "story-landing",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "dusk over a dry lake bed of brown sand, a small landing pod opened, a small anthropomorphic raccoon engineer in a sleek sand-coloured exoskeleton building suit with a round glass helmet visor, small jets on the back and a welding torch on one arm stepping out, behind them a tall rain machine of cold silver coils rising like metal trees above four big round glass water tanks unfolding with its lights coming on one by one, purple dusk sky",
+   "seed": 9008
+  },
+  {
+   "name": "story-first-drops",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "extreme close-up at dawn: tiny drops of dew running down cold silver metal coils and falling into an almost empty glass water tank, soft golden morning light",
+   "seed": 9009
+  },
+  {
+   "name": "story-dustmites",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "harsh noon desert: a swarm of small fast crimson insect creatures with six legs pouring out of a hole in the sand beside an old paved road, heat haze, a lone machine with four tanks in the distance",
+   "seed": 9010
+  },
+  {
+   "name": "story-dusk-raid",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "dark blue dusk sky, a flight of winged crimson insect creatures diving at glowing blue power masts and a domed reactor in the desert, a small raccoon in an exoskeleton flying up to meet them with jets",
+   "seed": 9011
+  },
+  {
+   "name": "story-water-carrier",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a slender insect-like hive creature on four thin legs carrying a glowing green orb of water inside its translucent body, healing wounded crimson creatures around it on a desert road",
+   "seed": 9012
+  },
+  {
+   "name": "story-dead-shaft",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a broken open burrow hole in desert sand revealing a short dry tunnel that ends in solid rock, glittering yellow crystals in the rubble, a raccoon in an exoskeleton looking down into it",
+   "seed": 9013
+  },
+  {
+   "name": "story-rockhide",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a huge slow walking fortress creature covered in thick overlapping grey armour plates marching down a desert road toward a tall rain machine of cold silver coils rising like metal trees above four big round glass water tanks, a small raccoon in an exoskeleton releasing a huge blue electric blast at it",
+   "seed": 9014
+  },
+  {
+   "name": "story-deep-drinker",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a colossal monster bursting up out of the desert ground, a mountain of crimson and purple armour with a glowing red core in its back, sand and rocks falling around it, a tiny raccoon figure and a machine with four tanks in the foreground for scale",
+   "seed": 9015
+  },
+  {
+   "name": "story-cloud",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "night, stars, a tall rain machine of cold silver coils rising like metal trees above four big round glass water tanks glowing softly, a single thin white cloud hanging over it lit by starlight, a small anthropomorphic raccoon engineer in a sleek sand-coloured exoskeleton building suit with a round glass helmet visor, small jets on the back and a welding torch on one arm sitting on the ladder looking up at the cloud",
+   "seed": 9016
+  },
+  {
+   "name": "story-second-sun",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a gigantic white-orange blast like a second sun on a desert road at sunset, a shockwave ring of sand, silhouettes of armoured monsters, a machine with four tanks far away",
+   "seed": 9017
+  },
+  {
+   "name": "story-last-day",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a tall rain machine of cold silver coils rising like metal trees above four big round glass water tanks roaring a huge column of white mist high into the sky, darkening clouds forming, giant armoured monsters and swarms of flying creatures approaching across the dunes, epic battle",
+   "seed": 9018
+  },
+  {
+   "name": "story-first-rain",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "heavy rain falling on a desert valley under dark grey clouds, a small anthropomorphic raccoon engineer in a sleek sand-coloured exoskeleton building suit with a round glass helmet visor, small jets on the back and a welding torch on one arm with the glass helmet open, face turned up to the rain, arms wide, puddles forming on cracked sand, emotional, beautiful",
+   "seed": 9019
+  },
+  {
+   "name": "story-below",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "deep underground, a dark still lake with glowing pale eggs floating in it, a faint crimson light, ominous and quiet, water drops falling from the cave ceiling",
+   "seed": 9020
+  },
+  {
+   "name": "story-sealed",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "style": "story",
+   "prompt": "a quiet desert valley at night after a battle, a collapsed burrow hole filled with fallen rock, a tall rain machine of cold silver coils rising like metal trees above four big round glass water tanks humming softly in the distance with blue lights, peaceful starry sky",
+   "seed": 9021
+  }
+ ]
+}

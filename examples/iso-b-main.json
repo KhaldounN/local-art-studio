@@ -1,0 +1,304 @@
+{
+ "project": "khal-amity",
+ "title": "Diamond view look 61: 12 buildings + ARC, 7 land things, 13 enemy sheets + hero sheet (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-core-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13000,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the ARC, the colony's heart: a gigantic fortified machine that pumps water up from deep underground to make rain clouds. A huge hexagonal armoured fortress with thick sloped walls, a tall central condenser tower with pipes, water tanks and big steam vents on top letting out white cloud vapour, glowing cyan water lines running through it, and six round empty gun mounts, one on each corner of the hexagon (no guns on them). colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-extractor-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13001,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a mining extractor: an armoured drilling rig over an ore hole, a big drill head and amber work lights. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-reactor-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13002,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a power reactor: a round armoured reactor dome with a glowing green energy core and cooling vents. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-pylon-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13003,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a small power pylon: a slim tower with a glowing cyan energy node on top and cables. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-radar-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13004,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a radar station: a large round radar dish on a short armoured tower with antennae. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-gatling-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13005,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the round armoured base of a gun turret: a low armoured drum on a heavy platform with an empty round gun mount on top (no gun: the gun is drawn separately). colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-lance-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13006,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the base of an energy cannon: a hexagonal armoured platform with magenta glowing power coils and an empty gun mount on top (no gun). colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-mortar-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13007,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a mortar pit: a round sandbagged gun pit dug into the sand with a short wide mortar tube pointing up in the middle. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-flak-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13008,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the base of an anti-air flak battery: a square armoured platform with ammunition boxes and an empty gun mount on top (no gun). colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-artillery-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13009,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the base of a long range artillery gun: a big armoured round turntable on a heavy concrete foundation with an empty gun mount (no gun). colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-lab-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13010,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a research laboratory: a compact armoured building with a glass dome, glowing screens and antennae. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-silo-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13011,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a missile launcher: a square armoured silo with big hatch doors open and a missile inside pointing up. colony colours: steel-teal armour plates, gunmetal, cyan glowing lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view, it stands on a diamond-shaped square footprint. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-hive-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13012,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. an enormous alien hive heart nest: a round organic mound of chitin and bone sunk into the sand with a glowing crimson core in its centre, menacing. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-tree-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13013,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a real oak tree from Earth with a broad round canopy of green leaves, growing straight out of the sand. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-pine-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13014,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a real pine tree from Earth, tall and dark green with layered conifer branches, growing straight out of the sand. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-bush-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13015,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a small round green leafy desert bush growing straight out of the sand. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-boulder-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13016,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a giant red-orange sandstone rock formation like the mountains of Wadi Rum, rounded weathered domes and cliffs. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-deposit-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13017,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. an ore deposit: a cluster of glowing amber crystals and ore chunks breaking out of the sand. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-wreck-61",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13018,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. the burnt-out wreck of a destroyed alien monster: charred broken chitin plates and bones. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, nothing on the ground around it, no shadow"
+  },
+  {
+   "name": "pick-skitter-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13019,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a small fast scuttling alien hunter with six thin clawed legs, about the size of a dog. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-strider-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13020,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a medium four-legged alien walker with a glowing bio-cannon growing from its back. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-bulwark-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13021,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a large wide armoured alien tank-beast with a massive bone shield plate over its head. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-hornet-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13022,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a flying alien monster with four torn membrane wings spread wide and a barbed tail stinger, orange glow, flying above the ground. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-leech-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13023,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a long segmented burrowing alien worm with a round mouth full of drill teeth, magenta glow. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-mender-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13024,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a slender alien carrying a glowing green healing orb in its body, four thin legs, green glow. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-crawler-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13025,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a low wide alien siege beast on eight short legs with a long organic artillery tube on its back, orange glow. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-brood-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13026,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a bloated alien broodmother with a cluster of glowing pink egg sacs on its back, six legs. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-juggernaut-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13027,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a huge slow alien walking fortress, its whole back covered in thick overlapping steel-grey armour plates. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-colossus-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13028,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. an enormous alien boss, a heavy apex predator with a massive body, four thick legs, huge crushing jaws and a glowing crimson core in its back. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-ravager-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13029,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a fast lean armoured alien hunter with two long scything blade arms and a spiked back, orange-red glow. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-wyvern-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13030,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a big armoured winged alien with two huge leathery bat wings spread wide and a long barbed tail, flying above the ground. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "pick-behemoth-61",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13031,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. a huge hulking alien siege beast, a wall of bone armour plates, massive tusks and a glowing purple-crimson maw. alien hive colours: crimson and purple chitin with dusty pores and glowing crimson details. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  },
+  {
+   "name": "other-architect-21",
+   "kind": "scene",
+   "size": [
+    1920,
+    512
+   ],
+   "seed": 13032,
+   "prompt": "A character turnaround sprite sheet for a video game: the SAME creature drawn five times in one row, evenly spaced, identical size, colours and details in every view. the hero: a raccoon engineer standing on its hind legs, wearing light armour and a tool belt, with a backpack of gear and a small cyan-glowing tool in its paw, friendly and brave. warm brown and grey fur, steel-teal armour with cyan lights. 2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Every view is seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. From left to right: 1 walking toward the viewer, 2 walking toward the lower right, 3 walking to the right (side view), 4 walking toward the upper right (we see its back and right side), 5 walking away from the viewer (its back). Plain pure white background, no shadows, no text, no numbers, no frames."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "project": "trash-yard",
+  "title": "Trashlands: 6 more seamless ground textures (owner 2026-12-06: generate more ground textures and use them)",
+  "mode": "compare",
+  "models": ["zimage", "klein"],
+  "count": 2,
+  "retries": 1,
+  "items": [
+    {"name": "ground-landfill2", "kind": "tile", "size": 1024, "init": "art-incoming/grounds/now-landfill.png", "denoise": 0.7, "seed": 61201,
+     "prompt": "A flat ground texture seen from directly above, evenly lit with no shadows: compacted landfill soil, packed brown-grey dirt with flattened plastic scraps, torn paper, bottle caps, bits of wire and small stones pressed into it, muted dusty colours, the same detail everywhere across the picture."},
+    {"name": "ground-asphalt", "kind": "tile", "size": 1024, "seed": 61202,
+     "prompt": "A flat ground texture seen from directly above, evenly lit with no shadows: old cracked dark grey asphalt with black tar-filled seams, dark oil stains, loose gravel and grit, faded and dusty, the same detail everywhere across the picture."},
+    {"name": "ground-rust", "kind": "tile", "size": 1024, "seed": 61203,
+     "prompt": "A flat ground texture seen from directly above, evenly lit with no shadows: rusty scrap ground, red-brown rust flakes, iron filings, thin corroded metal plates and bolts half buried in orange-brown dirt, muted colours, the same detail everywhere across the picture."},
+    {"name": "ground-clay", "kind": "tile", "size": 1024, "seed": 61204,
+     "prompt": "A flat ground texture seen from directly above, evenly lit with no shadows: dry cracked clay earth, pale tan-brown dirt split into irregular cracks, fine dust, a few small pebbles and tiny scraps of litter, muted colours, the same detail everywhere across the picture."},
+    {"name": "ground-grass", "kind": "tile", "size": 1024, "seed": 61205,
+     "prompt": "A flat ground texture seen from directly above, evenly lit with no shadows: trampled dry grass and weeds growing through dusty dirt, yellow-green and straw-coloured blades in clumps with bare brown earth between them, a few tiny bits of litter, muted colours, the same detail everywhere across the picture."},
+    {"name": "ground-sewer2", "kind": "tile", "size": 1024, "init": "art-incoming/grounds/now-sewer.png", "denoise": 0.7, "seed": 61206,
+     "prompt": "A flat ground texture seen from directly above, evenly lit with no shadows: a dried sewer floor, dark grey-green silt and sludge crust, damp patches, broken brick fragments, small gnawed bones and debris, grimy, the same detail everywhere across the picture."}
+  ]
+}

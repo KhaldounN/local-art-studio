@@ -1,0 +1,16 @@
+{
+ "project": "khal-amity",
+ "title": "Boulders as giant Wadi Rum mountains, 3 shapes from words (FLUX.2 klein, looks 55-57)",
+ "mode": "single",
+ "models": ["klein"],
+ "style": "sprite-on-white",
+ "retries": 1,
+ "items": [
+  {"name": "pick-boulder-55", "kind": "sprite", "big": true, "size": 1024, "seed": 15501,
+   "prompt": "a giant desert sandstone mountain seen from high above like a hand-painted game map: one huge rounded dome summit with smooth melted-looking rock, sheer cliff walls falling on every side, warm red-orange and tan sandstone, the sunlit top bright and the cliffs in deep brown shade so it clearly looks very tall, a few deep cracks running down its sides. It is a Wadi Rum jebel. One single mountain, nothing around it"},
+  {"name": "pick-boulder-56", "kind": "sprite", "big": true, "size": 1024, "seed": 15602,
+   "prompt": "a long giant sandstone mesa seen from high above like a hand-painted game map: a tall flat-topped rock ridge with vertical cliff walls, split in two by a narrow deep canyon, layered bands of red, orange and cream sandstone on the cliffs, the flat top sunlit and the canyon dark, clearly very tall. It is a Wadi Rum mountain. One single landform, nothing around it"},
+  {"name": "pick-boulder-57", "kind": "sprite", "big": true, "size": 1024, "seed": 15703,
+   "prompt": "a cluster of giant sandstone rock towers seen from high above like a hand-painted game map: five tall rounded pillars of red and orange rock packed together like a small mountain range, deep dark gaps between them, bulging weathered tops catching the sun, cliffs in deep shade so they clearly look very tall. Wadi Rum desert rock. One single group, nothing around it"}
+ ]
+}

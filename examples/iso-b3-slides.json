@@ -1,0 +1,112 @@
+{
+ "project": "khal-amity",
+ "title": "Story intro slides: 5 slides x 2 new paintings (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "story-slide-1-2",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14002,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. a green lush valley full of water: a wide blue lake and rivers, green fields, wooden stilt houses of a raccoon people, small fishing boats, sunny and peaceful"
+  },
+  {
+   "name": "story-slide-1-3",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14003,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. a green lush valley full of water: a wide blue lake and rivers, green fields, wooden stilt houses of a raccoon people, small fishing boats, sunny and peaceful"
+  },
+  {
+   "name": "story-slide-2-2",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14012,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. night over the green lake valley: glowing crimson alien seeds fall from space like meteors, then a swarm of crimson insect-like aliens burrows into the ground and drags the water down deep under the earth"
+  },
+  {
+   "name": "story-slide-2-3",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14013,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. night over the green lake valley: glowing crimson alien seeds fall from space like meteors, then a swarm of crimson insect-like aliens burrows into the ground and drags the water down deep under the earth"
+  },
+  {
+   "name": "story-slide-3-2",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14022,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. the same valley turned into a dry desert: the lake bed is cracked mud and sand dunes, dead trees, empty stilt houses, a harsh white sun"
+  },
+  {
+   "name": "story-slide-3-3",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14023,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. the same valley turned into a dry desert: the lake bed is cracked mud and sand dunes, dead trees, empty stilt houses, a harsh white sun"
+  },
+  {
+   "name": "story-slide-4-2",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14032,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. generations of raccoons living in a harsh underground cave town of tunnels, lit by small lamps, moss farms on the walls, families working hard together, tired but hopeful"
+  },
+  {
+   "name": "story-slide-4-3",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14033,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. generations of raccoons living in a harsh underground cave town of tunnels, lit by small lamps, moss farms on the walls, families working hard together, tired but hopeful"
+  },
+  {
+   "name": "story-slide-5-2",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14042,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. raccoon engineers finishing a gigantic machine called the ARC in a vast cave hangar: a huge fortified hexagonal water pump with condenser towers and pipes, glowing cyan water lines, ready to bring the rain back"
+  },
+  {
+   "name": "story-slide-5-3",
+   "kind": "scene",
+   "size": [
+    1344,
+    768
+   ],
+   "seed": 14043,
+   "prompt": "cinematic painted illustration for a video game intro, warm storybook mood, rich colour, painterly brushwork, wide shot, no text, no letters, no words, no signature, no logo, no watermark, no frame. raccoon engineers finishing a gigantic machine called the ARC in a vast cave hangar: a huge fortified hexagonal water pump with condenser towers and pipes, glowing cyan water lines, ready to bring the rain back"
+  }
+ ]
+}

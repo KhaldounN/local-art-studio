@@ -1,0 +1,108 @@
+{
+ "project": "khal-amity",
+ "title": "Hero options: 12 Nassim designs from the lore, diamond-view angle (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "other-architect-22",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13900,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a sand-coloured exoskeleton suit with a round glass helmet visor pushed open, brave and calm. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-23",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13901,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a patched miner suit from the cave town, a headlamp, moss-green cloth and leather straps, practical and humble. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-24",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13902,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a sleek steel-teal engineer suit with cyan glowing light strips, matching the colony machines. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-25",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13903,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: heavy welder armour with a big welding mask flipped up, a few sparks from the welding beam. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-26",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13904,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a light scout suit with flight goggles, a long scarf blowing in the wind, a compact jet pack. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-27",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13905,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a technician look with a tool belt full of wrenches and a backpack of pipes and valves. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-28",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13906,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a rain-blue hooded cloak over the suit, the water bead glowing softly, hopeful. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-29",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13907,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a sturdy exoskeleton with short mechanical leg braces and a bigger arm gun, strong and steady. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-30",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13908,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: desert travel wraps over light armour, sun-bleached cloth, a water flask, a wanderer. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-31",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13909,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a pilot jumpsuit with a radio headset and a small antenna on the backpack, talking to home. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-32",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13910,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a young cheerful look in a slightly oversized suit with big boots and bright orange details. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-33",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 13911,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture. Nassim wears a building suit: a light frame with two small jets on the back for flying, a welding beam tool on one arm, a small light gun on the other arm, and a tiny glass bead holding one drop of water on a cord around the neck. This design: a battle-worn look, scratched and dented armour plates, a determined face, steady and stubborn. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  }
+ ]
+}

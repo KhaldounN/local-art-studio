@@ -1,0 +1,22 @@
+{
+ "project": "khal-amity",
+ "title": "Pine 43 and bush 43 again, without flower pots: 2 variations (DreamShaper, looks 48-49)",
+ "mode": "single",
+ "models": ["dreamshaper"],
+ "style": "sprite-on-white",
+ "retries": 2,
+ "items": [
+  {"name": "pick-pine-48", "kind": "sprite", "init": "public/assets/sprites-png/tree-pine.png", "denoise": 0.6, "seed": 8301,
+   "prompt": "(one single round barrel cactus growing straight out of bare sand:1.4), ribbed green dome top with small spines and a ring of pink flowers, a little sand around its base",
+   "negative": "pot, flower pot, planter, vase, bowl, container, rim, several plants, group, scattered"},
+  {"name": "pick-bush-48", "kind": "sprite", "init": "public/assets/sprites-png/bush-1.png", "denoise": 0.6, "seed": 8302,
+   "prompt": "(one single dry desert scrub bush growing straight out of bare sand:1.4), a round tangle of dusty sage-green and straw-yellow twigs with small grey-green leaves",
+   "negative": "pot, flower pot, planter, vase, bowl, container, rim, several plants, group, scattered"},
+  {"name": "pick-pine-49", "kind": "sprite", "init": "public/assets/sprites-png/tree-pine.png", "denoise": 0.7, "seed": 8411,
+   "prompt": "(one wild desert cactus plant rooted in the sand:1.4), a fat round green cactus with deep ribs, pale spines and a few pink flowers on top, roots and pebbles at its edge",
+   "negative": "pot, flower pot, planter, vase, bowl, container, rim, several plants, group, scattered"},
+  {"name": "pick-bush-49", "kind": "sprite", "init": "public/assets/sprites-png/bush-1.png", "denoise": 0.7, "seed": 8412,
+   "prompt": "(one wild thorny desert shrub rooted in the sand:1.4), a loose round clump of dry twigs, silver-green leaves and a few tiny yellow flowers",
+   "negative": "pot, flower pot, planter, vase, bowl, container, rim, several plants, group, scattered"}
+ ]
+}

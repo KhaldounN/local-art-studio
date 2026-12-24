@@ -1,0 +1,12 @@
+{
+  "project": "demo",
+  "title": "Smoke test: one boulder from each model",
+  "mode": "compare",
+  "models": ["dreamshaper", "zimage", "klein", "schnell"],
+  "style": "cartoon-sprite",
+  "retries": 0,
+  "items": [
+    {"name": "smoke-boulder", "kind": "sprite", "seed": 42,
+     "prompt": "one single round sandstone desert boulder with layered orange and tan bands, seen from straight above"}
+  ]
+}

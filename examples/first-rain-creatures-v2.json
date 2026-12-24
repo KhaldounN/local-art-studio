@@ -1,0 +1,115 @@
+{
+ "project": "khal-amity",
+ "title": "First Rain story show: 13 creature portraits, redrawn (FLUX.2 klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "retries": 0,
+ "items": [
+  {
+   "name": "beast-dustmite",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a small fast animal the size of a dog with six thin clawed legs and a low flat body, scuttling close to the ground",
+   "seed": 9500
+  },
+  {
+   "name": "beast-dust-walker",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a medium animal walking on four legs, with a glowing orange spitting tube growing from its back",
+   "seed": 9501
+  },
+  {
+   "name": "beast-sand-wasp",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a flying wasp-like animal seen in flight, four torn membrane wings spread wide, a barbed tail, orange glow",
+   "seed": 9502
+  },
+  {
+   "name": "beast-saltback",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a large wide armoured beast on six stubby legs like a giant beetle or tortoise, its back covered in white crusted plates of old salt, a massive shield plate over its head",
+   "seed": 9503
+  },
+  {
+   "name": "beast-sapper",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a long segmented burrowing worm with no legs, half buried in the sand, a round mouth full of drill teeth, magenta glow",
+   "seed": 9504
+  },
+  {
+   "name": "beast-water-carrier",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a slender animal on four long thin legs, its body translucent with a glowing green orb of water inside it",
+   "seed": 9505
+  },
+  {
+   "name": "beast-brood-sac",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a bloated slow animal on six short legs, its swollen back covered in a cluster of glowing pink egg sacs",
+   "seed": 9506
+  },
+  {
+   "name": "beast-spitter",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a low wide animal on eight short legs like a crab, a long tube on its back dripping green acid",
+   "seed": 9507
+  },
+  {
+   "name": "beast-rockhide",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a huge slow animal like a walking fortress on four thick legs, its whole back covered in thick overlapping steel-grey armour plates, some cracked",
+   "seed": 9508
+  },
+  {
+   "name": "beast-sand-hound",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a fast lean four-legged hunting animal like an armoured wolf, two long scything blade arms at its shoulders, a spiked back, orange-red glow",
+   "seed": 9509
+  },
+  {
+   "name": "beast-sky-ray",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a huge flying animal shaped like a manta ray, wide leathery wings spread, a long whip tail, gliding in a dusky sky",
+   "seed": 9510
+  },
+  {
+   "name": "beast-deep-drinker",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a colossal beast as big as a hill on four thick legs, its massive armoured body swollen with water, huge jaws, a glowing crimson core in its back, tiny rocks around it for scale",
+   "seed": 9511
+  },
+  {
+   "name": "beast-dune-crusher",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature-animal",
+   "prompt": "a huge hulking beast on four legs like an armoured mammoth, a wall of bone armour plates, massive tusks and a glowing purple-crimson mouth",
+   "seed": 9512
+  }
+ ]
+}

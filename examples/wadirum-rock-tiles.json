@@ -1,0 +1,40 @@
+{
+ "project": "khal-amity",
+ "title": "Rock fields like Wadi Rum from above (4 seamless tiles, looks 89-92) (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "desert-tile",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-rock-89",
+   "kind": "tile",
+   "seed": 16000,
+   "prompt": "seamless tileable texture of a desert rock massif seen from directly above, like a satellite photo turned into hand-painted game art: dark brown and grey-brown sandstone with many sharp ridges and deep narrow crevasses running in one direction, rounded knobbly domes, sunlit tops and shaded gullies, small patches of orange-red sand caught between the ridges. Wadi Rum, Jordan. flat top-down view, even lighting from the upper left, no horizon, no sky, fills the whole square"
+  },
+  {
+   "name": "pick-rock-90",
+   "kind": "tile",
+   "seed": 16001,
+   "prompt": "seamless tileable texture of a desert rock massif seen from directly above, like a satellite photo turned into hand-painted game art: warm red-brown and dark umber sandstone with many sharp ridges and deep narrow crevasses running in one direction, rounded knobbly domes, sunlit tops and shaded gullies, small patches of orange-red sand caught between the ridges. Wadi Rum, Jordan. flat top-down view, even lighting from the upper left, no horizon, no sky, fills the whole square"
+  },
+  {
+   "name": "pick-rock-91",
+   "kind": "tile",
+   "seed": 16002,
+   "prompt": "seamless tileable texture of a desert rock massif seen from directly above, like a satellite photo turned into hand-painted game art: dark brown and grey-brown sandstone with many sharp ridges and deep narrow crevasses running in one direction, rounded knobbly domes, sunlit tops and shaded gullies, small patches of orange-red sand caught between the ridges. Wadi Rum, Jordan. flat top-down view, even lighting from the upper left, no horizon, no sky, fills the whole square",
+   "init": "art-incoming/ref/wadi-rock-a.png",
+   "denoise": 0.7
+  },
+  {
+   "name": "pick-rock-92",
+   "kind": "tile",
+   "seed": 16003,
+   "prompt": "seamless tileable texture of a desert rock massif seen from directly above, like a satellite photo turned into hand-painted game art: dark brown and grey-brown sandstone with many sharp ridges and deep narrow crevasses running in one direction, rounded knobbly domes, sunlit tops and shaded gullies, small patches of orange-red sand caught between the ridges. Wadi Rum, Jordan. flat top-down view, even lighting from the upper left, no horizon, no sky, fills the whole square",
+   "init": "art-incoming/ref/wadi-rock-b.png",
+   "denoise": 0.7
+  }
+ ]
+}

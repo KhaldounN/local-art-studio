@@ -1,0 +1,76 @@
+{
+ "project": "khal-amity",
+ "title": "Hero: 8 space-suit and armour designs of Nassim, diamond angle (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "other-architect-34",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16000,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: a full sealed white and teal space suit with a big round glass dome helmet, two oxygen tanks on the back, cyan lights. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-35",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16001,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: heavy power armour of thick steel-teal plates, broad shoulder guards and a glowing cyan visor helmet with raccoon ear bumps. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-36",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16002,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: desert ranger armour: sand-coloured cloth wrapped over light armour plates, dust goggles and a scarf, a small backpack. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-37",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16003,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: a sleek pilot flight suit with a closed helmet and a jetpack with two small folding wings, teal and white. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-38",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16004,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: a bulky miner exosuit with hydraulic arms, yellow and black hazard stripes and a lamp on the helmet. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-39",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16005,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: light scout armour with a short dark cloak, a slim helmet with an antenna and a cyan glowing visor. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-40",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16006,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: a retro-futuristic brass and copper diving-style space suit with round porthole windows on the helmet. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "other-architect-41",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16007,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. Nassim, a young raccoon engineer, clearly a raccoon: grey-brown fur, a black bandit mask around the eyes, small round ears and a striped ringed tail, standing upright and walking toward the lower right of the picture, holding a small light gun, a tiny glass bead holding one drop of water on a cord around the neck. This design: armoured engineer gear with a sealed helmet, a robotic tool arm over one shoulder and a small hovering helper drone. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single character, the whole body in view, centred, isolated on a plain pure white background, no shadow"
+  }
+ ]
+}

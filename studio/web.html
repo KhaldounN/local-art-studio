@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local Art Studio</title>
+<style>
+:root{--bg:#f6f4f0;--panel:#fff;--fg:#1d2127;--muted:#5d646e;--line:#dcd7ce;--ctl:#8a8378;--accent:#b5562a;--accent-fg:#fff;--bad:#a23b3b;--ok:#2f7a4f;--chip:#efe9e0;--check:#e4ded3}
+@media (prefers-color-scheme:dark){:root{--bg:#15181c;--panel:#1d2127;--fg:#e7e3dc;--muted:#9aa1ab;--line:#333941;--ctl:#727985;--accent:#e08a5c;--accent-fg:#1a1310;--bad:#e98a8a;--ok:#7cc79b;--chip:#2a2f36;--check:#23272d;color-scheme:dark}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 'Segoe UI',system-ui,-apple-system,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 16px 56px;display:grid;gap:18px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+h1{font:600 24px/1.2 'Segoe UI',system-ui,sans-serif;margin:0}
+h2{font:600 15px/1.3 'Segoe UI',system-ui,sans-serif;margin:0}
+h3{font:600 14px/1.3 'Segoe UI',system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
+header p,.hint{margin:0;color:var(--muted)}
+small{font-size:12px}
+.mono,code{font:12px/1.45 Consolas,'Cascadia Mono',monospace}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:14px;align-content:start;min-width:0}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:900px){.cols{grid-template-columns:1fr}}
+.side{display:grid;gap:18px;min-width:0}
+
+/* the runner strip */
+.runner{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ctl);flex:none}
+.dot.on{background:var(--ok);animation:pulse 1.6s ease-in-out infinite}
+.dot.wait{background:var(--accent)}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.dot.on{animation:none}.bar i{transition:none}}
+.runner .what{flex:1 1 260px;min-width:0}
+.runner .what b{display:block;overflow-wrap:anywhere}
+.runner .what span{display:block}
+.bar{height:6px;border-radius:3px;background:var(--chip);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .4s}
+
+/* form */
+label{display:grid;gap:4px;font-weight:600;font-size:13px;align-content:start}
+label small,legend small,summary small{font-weight:400;color:var(--muted)}
+input,select,textarea,button{font:inherit;color:inherit}
+input[type=text],input[type=number],select,textarea{width:100%;padding:8px 10px;border:1px solid var(--ctl);border-radius:6px;background:var(--bg)}
+input:disabled,select:disabled{opacity:.5}
+textarea{resize:vertical;min-height:64px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px;min-width:0}
+legend{font-weight:600;font-size:13px;padding:0;margin-bottom:6px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{display:block;font-weight:400}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;padding:6px 12px;border:1px solid var(--ctl);border-radius:6px;cursor:pointer;background:var(--bg)}
+.seg input:checked+span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}
+.seg input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.models{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.model{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;padding:10px;border:1px solid var(--ctl);border-radius:6px;font-weight:400;cursor:pointer;background:var(--bg)}
+.model:has(input:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.model:has(input:disabled){cursor:not-allowed}
+.model:has(input:disabled) b{color:var(--muted)}
+.model b{font-size:13px}
+.model .order{color:var(--accent);font-weight:600}
+.model small{grid-column:2;color:var(--muted)}
+.item{border:1px solid var(--line);border-radius:6px;padding:12px;display:grid;gap:10px;background:var(--bg)}
+.item input,.item select,.item textarea{background:var(--panel)}
+.item .top{display:grid;grid-template-columns:minmax(0,1fr) 190px auto;gap:10px;align-items:end}
+.item .top button{padding:8px 10px}
+@media (max-width:560px){.item .top{grid-template-columns:1fr}.item .top button{justify-self:start}}
+details summary{cursor:pointer;font-weight:600;font-size:13px}
+details .more{display:grid;gap:10px;margin-top:10px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px;align-items:end}
+.seedrow{display:flex;flex-wrap:wrap;gap:8px}
+.seedrow input{flex:1 1 120px;width:auto}
+@media (max-width:560px){.pair{grid-template-columns:1fr}}
+button{padding:8px 14px;border:1px solid var(--ctl);border-radius:6px;background:var(--panel);cursor:pointer}
+button:hover:not(:disabled){border-color:var(--accent)}
+button.main{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}
+button.quiet{padding:4px 10px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.msg{margin:0;padding:10px 12px;border-radius:6px;background:var(--chip);border-left:4px solid var(--ctl);overflow-wrap:anywhere}
+.msg.bad{border-left-color:var(--bad)}.msg.ok{border-left-color:var(--ok)}
+.msg b.bad{color:var(--bad)}.msg b.ok{color:var(--ok)}
+.msg ul{margin:4px 0 0;padding-left:18px}
+
+/* lists */
+.list{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.list li{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px 10px;border:1px solid var(--line);border-radius:6px}
+.list li.empty{border:0;padding:0;color:var(--muted);justify-content:flex-start}
+#done{max-height:560px;overflow-y:auto;padding-right:4px}
+.list .t{min-width:0;flex:1}
+.list .t b{display:block;overflow-wrap:anywhere;font-weight:600}
+.list .t span{color:var(--muted);font-size:12px;display:block;overflow-wrap:anywhere}
+.list button.open{all:unset;cursor:pointer;display:block;width:100%}
+.list button.open:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.list li.sel{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.tag{font-size:12px;padding:2px 8px;border-radius:10px;background:var(--chip);white-space:nowrap}
+.tag.bad{color:var(--bad)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.cmp{display:grid;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+.cmp:first-child{border-top:0;padding-top:0}
+#gallery.rows{display:grid;gap:16px;grid-template-columns:1fr}
+figure{margin:0;display:grid;gap:6px;align-content:start;min-width:0}
+figure a{display:block;border-radius:6px;overflow:hidden;border:1px solid var(--line);
+  background:repeating-conic-gradient(var(--check) 0 25%,transparent 0 50%) 0 0/16px 16px}
+figure img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+figure .none{display:grid;place-items:center;aspect-ratio:1;color:var(--muted);border:1px dashed var(--ctl);border-radius:6px}
+figcaption{color:var(--muted);overflow-wrap:anywhere}
+figcaption b{color:var(--fg);font-weight:600;display:block}
+figcaption .bad{color:var(--bad);display:block}
+figcaption .file{display:block}
+.cmp .gallery{grid-template-columns:repeat(auto-fill,minmax(150px,240px))}
+.ghead{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}
+.ghead>div:first-child{min-width:0;flex:1 1 260px}
+.ghead h2:focus{outline:none}
+.ghead .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Local Art Studio</h1>
+    <p>Write what you want drawn, add it to the queue, and pick from the results. Everything runs on this computer.</p>
+  </header>
+  <noscript><p class="msg bad">This page needs JavaScript. Please turn it on for this address.</p></noscript>
+
+  <section class="panel runner" aria-label="The runner">
+    <span class="dot" id="dot"></span>
+    <div class="what"><b id="runState" aria-live="polite">Loading…</b><span class="hint" id="runDetail"></span>
+      <div class="bar" id="barWrap" role="progressbar" aria-label="Pictures drawn" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><i id="bar"></i></div>
+      <span class="hint"><small>The runner is the separate window that does the drawing. It keeps drawing when you close this page.</small></span></div>
+    <button class="main" id="startBtn" type="button" disabled>Start drawing</button>
+  </section>
+  <p class="msg" id="runMsg" role="status" hidden></p>
+
+  <section class="panel" id="results" aria-labelledby="resTitle" hidden>
+    <div class="ghead">
+      <div><h2 id="resTitle" tabindex="-1"></h2><span class="hint" id="resState"></span><span class="hint mono" id="resMeta" style="display:block"></span></div>
+      <div class="tools">
+        <div class="seg" id="filter" role="group" aria-label="Which pictures to show">
+          <label><input type="radio" name="filter" value="all" checked><span>All</span></label>
+          <label><input type="radio" name="filter" value="flagged"><span id="flagLabel">Needs a look</span></label>
+        </div>
+        <button type="button" class="quiet" id="closeRes">Close</button>
+      </div>
+    </div>
+    <p class="msg bad" id="resError" hidden></p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <main class="cols">
+    <form class="panel" id="form" novalidate>
+      <h2>New request</h2>
+      <div class="row">
+        <label>Project <small>the game the pictures are for</small><select id="project"></select></label>
+        <label>Title <small>a short name for this batch</small><input type="text" id="title" maxlength="120" placeholder="Desert rocks, first try" required></label>
+      </div>
+      <p class="msg bad" id="projectMsg" hidden></p>
+
+      <fieldset>
+        <legend>Mode</legend>
+        <div class="seg" id="mode">
+          <label><input type="radio" name="mode" value="single" checked><span>Single</span></label>
+          <label><input type="radio" name="mode" value="compare"><span>Compare</span></label>
+          <label><input type="radio" name="mode" value="chain"><span>Chain</span></label>
+        </div>
+        <p class="hint" id="modeHint"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Models <small id="modelHint"></small></legend>
+        <div class="models" id="models"></div>
+      </fieldset>
+
+      <div class="row">
+        <label>Style <small>words added to every prompt</small><select id="style"></select></label>
+        <label>Pictures per item <small>1 to 20</small><input type="number" id="count" min="1" max="20" step="1" value="1" required></label>
+        <label>Size <small>smaller is faster</small><select id="size">
+          <option value="1024">1024 × 1024 (square)</option>
+          <option value="768">768 × 768 (faster)</option>
+          <option value="512">512 × 512 (fastest)</option>
+          <option value="1344,768">1344 × 768 (wide scene)</option>
+          <option value="768,1344">768 × 1344 (tall)</option>
+        </select></label>
+        <label id="denoiseWrap" hidden>Chain strength <small>how much the second model may change the draft: 0.2 a little, 0.8 a lot</small>
+          <input type="number" id="denoise" min="0.1" max="0.95" step="0.05" value="0.45" required disabled></label>
+      </div>
+
+      <fieldset>
+        <legend>What to draw <small>one item = one thing; each item gets its own file name</small></legend>
+        <div id="items" style="display:grid;gap:10px"></div>
+        <div><button type="button" id="addItem">+ Add another item</button></div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit" class="main" id="addBtn">Add to queue</button>
+        <button type="button" id="checkBtn">Check only</button>
+        <span class="hint"><small>"Check only" tells you how many pictures it would draw, and queues nothing.</small></span>
+      </div>
+      <div class="msg" id="formMsg" role="status" hidden></div>
+    </form>
+
+    <div class="side">
+      <section class="panel" aria-labelledby="qH">
+        <h2 id="qH">Waiting in the queue</h2>
+        <ul class="list" id="queue"><li class="empty">Loading…</li></ul>
+      </section>
+      <section class="panel" id="failedPanel" aria-labelledby="fH" hidden>
+        <h2 id="fH">Could not run</h2>
+        <p class="hint">The runner refused these requests. Click one to see why, then add a corrected request.</p>
+        <ul class="list" id="failed"></ul>
+      </section>
+      <section class="panel" aria-labelledby="dH">
+        <h2 id="dH">Finished</h2>
+        <ul class="list" id="done"><li class="empty">Loading…</li></ul>
+        <p class="hint" id="doneNote" hidden></p>
+      </section>
+    </div>
+  </main>
+
+</div>
+
+<template id="itemTpl">
+  <div class="item">
+    <div class="top">
+      <label>File name <small>letters, numbers and - ; no ".png" needed</small><input type="text" class="i-name" maxlength="80" placeholder="desert-boulder" required></label>
+      <label>Kind <small>cut out = background removed</small><select class="i-kind"></select></label>
+      <button type="button" class="quiet i-remove">Remove<span hidden> this item</span></button>
+    </div>
+    <label>Prompt <small>describe the picture</small><textarea class="i-prompt" required placeholder="a round sandstone boulder, seen from above"></textarea></label>
+    <label>Avoid <small>optional; only DreamShaper reads it</small><input type="text" class="i-negative" placeholder="text, watermark, cropped"></label>
+    <details>
+      <summary>More options <small>start from a picture, seed</small></summary>
+      <div class="more">
+        <div class="pair">
+          <label>Start from picture <small>optional: a picture inside the project folder, which the model redraws</small><input type="text" class="i-init" placeholder="art/tree.png"></label>
+          <label>Strength <small>0.3 stays close, 0.8 changes a lot</small><input type="number" class="i-denoise" min="0.05" max="1" step="0.05" value="0.6" required disabled></label>
+        </div>
+        <label>Seed <small>optional: the same seed draws the same picture again; a new seed gives a new version</small>
+          <span class="seedrow"><input type="number" class="i-seed" min="0" max="2147483647" step="1" placeholder="automatic" aria-label="Seed">
+          <button type="button" class="quiet i-vary">New variation</button></span></label>
+      </div>
+    </details>
+    <p class="hint"><small>A file name you used before replaces that picture. The old one is moved to the project's archive folder.</small></p>
+  </div>
+</template>
+
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many || one + 's'}`;
+const DOWN = 'The studio is not answering. Start it again with open-studio.bat.';
+const KIND_HELP = {sprite: 'sprite (cut out)', head: 'turret head (cut out)', fx: 'effect (on black)', tile: 'tile (seamless, not cut out)', scene: 'scene (whole picture)'};
+const MODE_HELP = {
+  single: 'One model draws every item.',
+  compare: 'Several models draw the same items, so you can pick the best. Tick two or more models.',
+  chain: 'One model draws a draft, then a second model redraws on top of it. Tick exactly two models: first the one for the draft.'
+};
+const STATE_TEXT = {
+  waiting: 'Waiting in the queue. Nothing is drawn yet.',
+  drawing: 'Drawing now. New pictures appear here as they finish.',
+  cancelled: 'This request was cancelled.',
+  failed: 'This request could not run.',
+  unknown: 'No request with this name was found. It may have been deleted.'
+};
+let setup = {models: [], projects: [], kinds: [], shown_done: 40}, picked = [], viewing = null, viewState = '', lastState = null;
+let sending = false, lastQueued = '', lastLists = {}, lastGallery = '', lastRun = '';
+
+async function api(path, body) {
+  let r, data;
+  try {
+    r = await fetch(path, body ? {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)} : {cache: 'no-store'});
+  } catch (e) { throw new Error(DOWN); }
+  try { data = await r.json(); } catch (e) { throw new Error(r.ok ? 'The studio sent an answer this page could not read. Reload the page.' : DOWN); }
+  if (!data || data.error) throw new Error((data && data.error) || DOWN);
+  return data;
+}
+const mode = () => document.querySelector('input[name=mode]:checked').value;
+const project = () => setup.projects.find(p => p.key === $('project').value) || {styles: [], for_sale: false, problem: ''};
+const filterValue = () => document.querySelector('input[name=filter]:checked').value;
+
+function say(box, kind, text, list) {
+  if (!text && !(list && list.length)) { box.hidden = true; return; }
+  box.hidden = false;
+  box.className = 'msg ' + kind;
+  box.setAttribute('role', kind === 'bad' ? 'alert' : 'status');
+  box.replaceChildren(el('b', {className: kind, textContent: text}), ...(list && list.length ? [el('ul', {}, ...list.map(t => el('li', {textContent: t})))] : []));
+}
+
+/* ---------- the form ---------- */
+function blockedWhy(m, p) {
+  if (!m.installed) return 'not installed yet (run setup\\download-models.bat)';
+  if (p.for_sale && !m.sell) return 'its licence does not allow selling, and this project is a game that may be sold';
+  return '';
+}
+
+function buildModels() {  // when the project or the mode changes
+  const p = project(), single = mode() === 'single';
+  picked = picked.filter(k => setup.models.some(m => m.key === k && !blockedWhy(m, p)));
+  picked = picked.slice(0, single ? 1 : mode() === 'chain' ? 2 : 99);
+  $('models').replaceChildren(...setup.models.map(m => {
+    const blocked = blockedWhy(m, p);
+    const box = el('input', {type: single ? 'radio' : 'checkbox', name: 'model', value: m.key});
+    box.addEventListener('change', () => {
+      picked = single ? [m.key] : box.checked ? [...picked.filter(k => k !== m.key), m.key] : picked.filter(k => k !== m.key);
+      syncModels();
+    });
+    return el('label', {className: 'model'}, box, el('b', {}, m.label, el('span', {className: 'order'})),
+      el('small', {textContent: blocked ? 'Cannot be used here: ' + blocked + '.' : `Licence: ${m.licence}. ${m.note}`}),
+      el('small', {textContent: m.strengths}));
+  }));
+  syncModels();
+}
+
+function syncModels() {  // after a tick: update the cards in place, so the keyboard focus stays where it is
+  const p = project(), m = mode(), full = m === 'chain' && picked.length >= 2;
+  for (const card of $('models').children) {
+    const box = card.querySelector('input'), model = setup.models.find(x => x.key === box.value);
+    box.checked = picked.includes(box.value);
+    box.disabled = !!blockedWhy(model, p) || (full && !box.checked);
+    card.querySelector('.order').textContent = m === 'chain' && box.checked ? (picked.indexOf(box.value) === 0 ? ' · 1st: draws the draft' : ' · 2nd: finishes it') : '';
+  }
+  $('modelHint').textContent = m === 'single' ? 'tick one' : m === 'chain' ? (full ? 'two ticked; untick one to change' : 'tick two: first the draft model') : 'tick two or more';
+}
+
+function onProject() {
+  const p = project();
+  $('style').replaceChildren(el('option', {value: '', textContent: '(no style)'}), ...p.styles.map(s => el('option', {value: s, textContent: s})));
+  say($('projectMsg'), 'bad', p.problem ? 'This project cannot be used on this computer: ' + p.problem : '');
+  if (!picked.length && p.default_model) picked = [p.default_model];
+  buildModels();
+}
+
+function onMode() {
+  $('modeHint').textContent = MODE_HELP[mode()];
+  $('denoiseWrap').hidden = mode() !== 'chain';
+  $('denoise').disabled = mode() !== 'chain';  // a switched-off field is not checked and cannot block "Add to queue"
+  buildModels();
+}
+
+function addItem() {
+  const node = $('itemTpl').content.firstElementChild.cloneNode(true);
+  const q = c => node.querySelector(c);
+  q('.i-kind').append(...setup.kinds.map(k => el('option', {value: k, textContent: KIND_HELP[k] || k, selected: k === 'sprite'})));
+  q('.i-remove').addEventListener('click', () => { node.remove(); syncItems(); $('addItem').focus(); formChanged(); });
+  q('.i-init').addEventListener('input', () => { q('.i-denoise').disabled = !q('.i-init').value.trim(); });
+  q('.i-vary').addEventListener('click', () => { q('.i-seed').value = 1 + Math.floor(Math.random() * 99999); formChanged(); });
+  $('items').append(node);
+  syncItems();
+  return node;
+}
+
+function syncItems() {
+  const nodes = [...$('items').children];
+  nodes.forEach((n, i) => {
+    const b = n.querySelector('.i-remove');
+    b.disabled = nodes.length === 1;
+    b.title = nodes.length === 1 ? 'A request needs at least one item' : '';
+    b.setAttribute('aria-label', `Remove item ${i + 1}`);
+  });
+}
+
+function buildRequest() {
+  const size = $('size').value.split(',').map(Number);
+  const req = {
+    project: $('project').value, title: $('title').value.trim(), mode: mode(), models: [...picked],
+    count: Math.round(+$('count').value) || 1, size: size.length === 1 ? size[0] : size,
+    items: [...$('items').children].map(n => {
+      const v = c => n.querySelector(c).value.trim();
+      const it = {name: v('.i-name').replace(/\.png$/i, ''), kind: v('.i-kind'), prompt: v('.i-prompt')};
+      if (v('.i-negative')) it.negative = v('.i-negative');
+      if (v('.i-init')) { it.init = v('.i-init').replace(/\\/g, '/'); it.denoise = +v('.i-denoise'); }
+      if (v('.i-seed') !== '') it.seed = Math.round(+v('.i-seed'));
+      return it;
+    })
+  };
+  if ($('style').value) req.style = $('style').value;
+  if (req.mode === 'chain') req.chain_denoise = +$('denoise').value;
+  return req;
+}
+
+function localProblems(req) {  // what this page can see without asking the studio
+  const bad = [], n = req.models.length;
+  if (project().problem) bad.push('Choose a project that works on this computer.');
+  if (req.mode === 'single' && n !== 1) bad.push('Tick one model.');
+  if (req.mode === 'compare' && n < 2) bad.push('Compare mode needs two or more models. Tick another model, or switch the mode to Single.');
+  if (req.mode === 'chain' && n !== 2) bad.push('Chain mode needs exactly two models: tick the draft model first, then the model that finishes it.');
+  const seen = new Set();
+  for (const it of req.items) {
+    const key = it.name.toLowerCase();
+    if (key && seen.has(key)) bad.push(`Two items have the file name "${it.name}". Give each item its own name, or the second picture would replace the first.`);
+    seen.add(key);
+  }
+  return bad;
+}
+
+function setSending(on) {
+  sending = on;
+  $('addBtn').disabled = $('checkBtn').disabled = on;
+}
+
+function formChanged() { if (!sending) $('formMsg').hidden = true; }
+
+async function send(dry) {
+  if (sending) return;
+  const box = $('formMsg');
+  if (!$('form').reportValidity()) return say(box, 'bad', 'One field is empty or its number is out of range. Your browser has marked it. Fix it and try again.');
+  const req = buildRequest(), bad = localProblems(req), text = JSON.stringify(req);
+  if (bad.length) return say(box, 'bad', 'Please fix this first:', bad);
+  if (!dry && text === lastQueued) return say(box, 'bad', 'You have just queued exactly this request. To draw it again, change something first: for example the title, or press "New variation" on an item.');
+  setSending(true);
+  try {
+    const out = await api('/api/add', {request: req, dry});
+    const pics = plural(out.pictures, 'picture');
+    if (!out.ok) say(box, 'bad', dry ? 'Not ready yet. Please fix:' : 'Not queued. Please fix:', out.problems && out.problems.length ? out.problems : ['Something in the request is not right.']);
+    else if (dry) say(box, 'ok', `Looks fine: this would draw ${pics}. Nothing was queued.`);
+    else {
+      lastQueued = text;
+      say(box, 'ok', `Queued: ${pics}. ` + (lastState && (lastState.running || lastState.waiting) ? 'The runner will draw it after the requests before it.' : 'Press "Start drawing" at the top to begin.'));
+      refresh();
+    }
+  } catch (e) { say(box, 'bad', e.message); }
+  setSending(false);
+}
+
+/* ---------- runner strip and lists ---------- */
+function setText(node, text) { if (node.textContent !== text) node.textContent = text; }  // a live region only speaks when it changes
+
+function listItem(r, extra) {
+  const open = el('button', {className: 'open', type: 'button'}, el('b', {textContent: r.title || r.id}), el('span', {textContent: extra}));
+  open.dataset.k = 'open:' + r.id;
+  open.addEventListener('click', () => show(r.id, true));
+  const li = el('li', {}, el('div', {className: 't'}, open));
+  li.dataset.id = r.id;
+  return li;
+}
+
+function renderList(box, key, data, build) {  // rebuild a list only when its data changed, and keep the keyboard focus
+  const text = JSON.stringify(data);
+  if (lastLists[key] === text) return;
+  lastLists[key] = text;
+  const focus = box.contains(document.activeElement) ? document.activeElement.dataset.k : null;
+  box.replaceChildren(...build());
+  if (focus) { const again = [...box.querySelectorAll('[data-k]')].find(n => n.dataset.k === focus); if (again) again.focus(); }
+  markSelected();
+}
+
+function markSelected() {
+  for (const li of document.querySelectorAll('.list li[data-id]')) li.classList.toggle('sel', li.dataset.id === viewing);
+}
+
+async function cancelRequest(r, button) {
+  button.disabled = true;
+  try {
+    const o = await api('/api/cancel', {id: r.id});
+    if (o.ok) say($('runMsg'), 'ok', `Cancelled: ${r.title || r.id}. Nothing of it was drawn.`);
+    else say($('runMsg'), 'bad', (o.problems || ['It could not be cancelled.']).join(' '));
+  } catch (e) { say($('runMsg'), 'bad', e.message); }
+  await refresh();
+  if (viewing === r.id) show(r.id, false);
+}
+
+function drawState(s) {
+  lastState = s;
+  const st = s.status || {}, busy = s.running && st.request, starting = busy && st.state === 'starting', n = s.queue.length;
+  $('dot').className = 'dot' + (s.running ? ' on' : s.waiting ? ' wait' : '');
+  setText($('runState'), busy ? `${starting ? 'Getting ready' : 'Drawing'}: ${st.title || st.request}`
+    : s.running || s.waiting === 'starting' ? 'The runner is starting…'
+    : s.waiting === 'waiting' ? 'Waiting for the graphics card'
+    : n ? `Not drawing. ${plural(n, 'request is', 'requests are')} waiting.` : 'Nothing to draw');
+  setText($('runDetail'), busy && !starting ? [`${st.done ?? 0} of ${st.total ?? '?'} pictures`, st.state, st.model, `${st.minutes_so_far ?? 0} min so far`].filter(Boolean).join(' · ')
+    : busy ? 'Checking the request and loading the model.'
+    : s.running || s.waiting === 'starting' ? 'It takes a few seconds.'
+    : s.waiting === 'waiting' ? 'Another job is using it. Drawing starts by itself when the card is free.'
+    : n ? 'Press "Start drawing".' : 'Add a request to begin.');
+  const pct = busy && st.total ? Math.round(100 * (st.done || 0) / st.total) : 0;
+  $('barWrap').hidden = !(busy && st.total);
+  $('barWrap').setAttribute('aria-valuenow', pct);
+  $('bar').style.width = pct + '%';
+  const run = s.running || !!s.waiting;
+  $('startBtn').disabled = run || !n;
+  setText($('startBtn'), s.running ? 'Drawing…' : s.waiting ? 'Starting…' : 'Start drawing');
+  $('startBtn').title = !run && !n ? 'Add a request to the queue first' : '';
+  const runKey = String(s.running) + s.waiting;
+  if (runKey !== lastRun) { if (lastRun && s.running) $('runMsg').hidden = true; lastRun = runKey; }
+
+  renderList($('queue'), 'queue', s.queue, () => s.queue.length ? s.queue.map(r => {
+    const li = listItem(r, `${r.project} · ${plural(r.items, 'item')}`);
+    if (r.drawing) li.append(el('span', {className: 'tag', textContent: 'drawing'}));
+    else if (r.locked) li.append(el('span', {className: 'tag', textContent: 'next'}));
+    else {
+      const b = el('button', {className: 'quiet', type: 'button', textContent: 'Cancel'});
+      b.dataset.k = 'cancel:' + r.id;
+      b.setAttribute('aria-label', `Cancel ${r.title || r.id}`);
+      b.addEventListener('click', () => cancelRequest(r, b));
+      li.append(b);
+    }
+    return li;
+  }) : [el('li', {className: 'empty', textContent: 'Nothing is waiting.'})]);
+
+  $('failedPanel').hidden = !s.failed.length;
+  renderList($('failed'), 'failed', s.failed, () => s.failed.map(r => listItem(r, r.error || 'See the log for the reason.')));
+
+  renderList($('done'), 'done', s.done, () => s.done.length ? s.done.map(r => {
+    const li = listItem(r, [r.project, r.mode, plural(r.pictures, 'picture'), (r.finished || '').replace('T', ' ')].filter(Boolean).join(' · '));
+    if (r.flagged) li.append(el('span', {className: 'tag bad', textContent: `${r.flagged} ${r.flagged === 1 ? 'needs' : 'need'} a look`}));
+    return li;
+  }) : [el('li', {className: 'empty', textContent: 'No finished requests yet.'})]);
+  $('doneNote').hidden = !(s.done_total > s.done.length);
+  setText($('doneNote'), `Showing the newest ${s.done.length} of ${s.done_total}. Older ones are still in the requests/done folder.`);
+}
+
+/* ---------- results ---------- */
+function figure(res, p, byModel) {
+  const src = `/img?project=${encodeURIComponent(res.project)}&file=${encodeURIComponent(p.file)}&v=${encodeURIComponent(p.time || '')}`;
+  const facts = [byModel ? '' : (p.model_label || p.model), p.seconds ? Math.round(p.seconds) + ' s' : '', p.attempts ? plural(p.attempts, 'try', 'tries') : '', p.seed != null ? 'seed ' + p.seed : ''].filter(Boolean).join(' · ');
+  const cap = el('figcaption', {className: 'mono'}, el('b', {textContent: byModel ? (p.model_label || p.model || '') : p.file}), byModel ? el('span', {className: 'file', textContent: p.file}) : '', facts);
+  if (p.problems && p.problems.length) cap.append(el('span', {className: 'bad', textContent: 'Needs a look: ' + p.problems.join('; ')}));
+  const pic = p.status === 'failed' ? el('div', {className: 'none', textContent: 'not drawn'})
+    : el('a', {href: src, target: '_blank', rel: 'noopener', title: p.prompt || ''}, el('img', {src: src + '&small=1', alt: `${p.file}${p.status !== 'ok' ? ' (needs a look)' : ''}`, loading: 'lazy'}));
+  return el('figure', {}, pic, cap);
+}
+
+function compareRows(res, pics) {  // one row per item, the models side by side
+  const models = Array.isArray(res.models) ? res.models : [], rows = new Map();
+  for (const p of pics) {
+    const m = /^(.*)__v(\d+)\.png$/.exec(p.file || '') || [0, p.file || '', '1'];
+    let base = m[1];
+    for (const k of models) if (base.endsWith('-' + k)) base = base.slice(0, -k.length - 1);
+    const key = base + (m[2] !== '1' ? `, version ${m[2]}` : '');
+    if (!rows.has(key)) rows.set(key, []);
+    rows.get(key).push(p);
+  }
+  return [...rows].map(([name, list]) => el('section', {className: 'cmp'}, el('h3', {textContent: name}), el('div', {className: 'gallery'}, ...list.map(p => figure(res, p, true)))));
+}
+
+function renderResults(res, id) {
+  const flaggedOnly = filterValue() === 'flagged';
+  const key = JSON.stringify(res) + flaggedOnly;
+  if (key === lastGallery) return;
+  lastGallery = key;
+  const all = (res.pictures || []), drafts = all.filter(p => /-draft__/.test(p.file || '')), pics = all.filter(p => !/-draft__/.test(p.file || ''));
+  const flagged = pics.filter(p => p.status !== 'ok'), shown = flaggedOnly ? flagged : pics;
+  const live = res.state === 'waiting' || res.state === 'drawing', chain = res.mode === 'chain';
+  $('results').hidden = false;
+  setText($('resTitle'), res.title || id);
+  let text = res.state === 'finished' ? `Finished ${(res.finished || '').replace('T', ' ')}. ${plural(pics.length, 'picture')}` + (flagged.length ? `, ${flagged.length} ${flagged.length === 1 ? 'needs' : 'need'} a look.` : ', all passed the checks.') : STATE_TEXT[res.state] || '';
+  if (res.state === 'drawing' && chain && res.expected && drafts.length < res.expected / 2) text = `Drawing now. The first model draws the drafts first: ${drafts.length} of ${res.expected / 2} done. The finished pictures come after that.`;
+  else if (res.state === 'drawing' && res.expected) text = `Drawing now: ${pics.length} of ${chain ? res.expected / 2 : res.expected} pictures done. New pictures appear here as they finish.`;
+  setText($('resState'), text);
+  setText($('resMeta'), [id, res.project, res.mode].filter(Boolean).join(' · '));
+  say($('resError'), 'bad', res.state === 'failed' ? (res.reason || 'The reason is in logs/runner.log.') : '');
+  $('filter').hidden = !pics.length;
+  setText($('flagLabel'), `Needs a look (${flagged.length})`);
+  const none = flaggedOnly && pics.length ? 'Every picture passed the checks.' : live ? (res.state === 'waiting' ? '' : drafts.length ? 'The drafts are being drawn. No finished picture yet.' : 'No pictures yet.') : res.state === 'finished' ? 'This request has no pictures.' : '';
+  const box = $('gallery'), rows = res.mode === 'compare' && shown.length;
+  box.className = rows ? 'rows' : 'gallery';
+  box.replaceChildren(...(shown.length ? (rows ? compareRows(res, shown) : shown.map(p => figure(res, p, false))) : none ? [el('p', {className: 'hint', textContent: none})] : []));
+}
+
+async function show(id, byUser) {
+  if (id !== viewing) { document.querySelector('input[name=filter][value=all]').checked = true; lastGallery = ''; }
+  viewing = id;
+  markSelected();
+  if (byUser && decodeURIComponent(location.hash.slice(1)) !== id) history.replaceState(null, '', '#' + encodeURIComponent(id));
+  let res;
+  try { res = await api('/api/result?id=' + encodeURIComponent(id)); }
+  catch (e) {
+    if (byUser && viewing === id) { $('results').hidden = false; setText($('resTitle'), id); setText($('resState'), ''); setText($('resMeta'), ''); $('filter').hidden = true; $('gallery').replaceChildren(); lastGallery = ''; say($('resError'), 'bad', e.message); }
+    return;
+  }
+  if (viewing !== id) return;
+  viewState = res.state;
+  renderResults(res, id);
+  if (byUser) {  // only after a click: bring the pictures into view and tell screen readers where we are
+    $('results').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    $('resTitle').focus({preventScroll: true});
+  }
+}
+
+function closeResults() {
+  const li = [...document.querySelectorAll('.list li[data-id]')].find(n => n.dataset.id === viewing);
+  viewing = null; viewState = ''; lastGallery = '';
+  $('results').hidden = true;
+  history.replaceState(null, '', location.pathname + location.search);
+  markSelected();
+  if (li) li.querySelector('button.open').focus();
+}
+
+async function refresh() {
+  let s;
+  try { s = await api('/api/state'); }
+  catch (e) {
+    setText($('runState'), 'The studio is not answering');
+    setText($('runDetail'), 'Start it again with open-studio.bat. This page keeps trying.');
+    $('dot').className = 'dot'; $('barWrap').hidden = true; $('startBtn').disabled = true;
+    return;
+  }
+  drawState(s);
+  // keep the gallery fresh while its request is waiting or drawing, and once more when it has just finished
+  if (viewing && (viewState === 'waiting' || viewState === 'drawing' || s.queue.some(r => r.id === viewing))) show(viewing, false);
+}
+
+$('form').addEventListener('submit', e => { e.preventDefault(); send(false); });
+$('form').addEventListener('invalid', e => { const d = e.target.closest('details'); if (d) d.open = true; }, true);  // a wrong field inside "More options" must be visible
+$('form').addEventListener('input', formChanged);
+$('form').addEventListener('change', formChanged);
+$('checkBtn').addEventListener('click', () => send(true));
+$('addItem').addEventListener('click', () => { addItem().querySelector('.i-name').focus(); formChanged(); });
+$('project').addEventListener('change', () => { picked = []; onProject(); });
+$('mode').addEventListener('change', onMode);
+$('filter').addEventListener('change', () => viewing && show(viewing, false));
+$('closeRes').addEventListener('click', closeResults);
+$('startBtn').addEventListener('click', async () => {
+  $('startBtn').disabled = true;
+  try { const o = await api('/api/start', {}); say($('runMsg'), 'ok', o.note || 'The runner is starting.'); }
+  catch (e) { say($('runMsg'), 'bad', e.message); }
+  setTimeout(refresh, 1500);
+});
+addEventListener('hashchange', () => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id && id !== viewing) show(id, true); else if (!id && viewing) closeResults();
+});
+
+(async () => {
+  try { setup = await api('/api/setup'); }
+  catch (e) { setText($('runState'), 'The studio is not answering'); setText($('runDetail'), 'Start it again with open-studio.bat, then reload this page.'); return; }
+  $('project').append(...setup.projects.map(p => el('option', {value: p.key, textContent: p.name + (p.problem ? ' (not on this computer)' : p.for_sale ? ' (may be sold)' : '')})));
+  const first = setup.projects.find(p => !p.problem);
+  if (first) $('project').value = first.key;
+  addItem(); onProject(); onMode();
+  await refresh();
+  if (location.hash.length > 1) show(decodeURIComponent(location.hash.slice(1)), true);  // a link straight to one request
+  setInterval(refresh, 3000);
+})();
+</script>
+</html>

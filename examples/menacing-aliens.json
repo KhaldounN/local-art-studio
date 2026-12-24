@@ -1,0 +1,403 @@
+{
+ "project": "khal-amity",
+ "title": "Scarier aliens: 3 versions of each, from the 3D look (pictures only)",
+ "mode": "single",
+ "models": [
+  "dreamshaper"
+ ],
+ "count": 1,
+ "style": "iso-plain",
+ "retries": 2,
+ "items": [
+  {
+   "name": "menace-skitter-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a small fast alien beetle with a big domed tan shell covered in knobs and a hooked horn at the back, a red-brown belly, a pointed snout with red eyes and pincers, six long thin legs, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/skitter/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7300
+  },
+  {
+   "name": "menace-skitter-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a small fast alien beetle with a big domed tan shell covered in knobs and a hooked horn at the back, a red-brown belly, a pointed snout with red eyes and pincers, six long thin legs, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/skitter/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7331
+  },
+  {
+   "name": "menace-skitter-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a small fast alien beetle with a big domed tan shell covered in knobs and a hooked horn at the back, a red-brown belly, a pointed snout with red eyes and pincers, six long thin legs, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/skitter/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 7362
+  },
+  {
+   "name": "menace-strider-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a long armoured alien beetle with a drill-tipped spike gun growing from its nose, four strong legs, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/strider/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7393
+  },
+  {
+   "name": "menace-strider-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a long armoured alien beetle with a drill-tipped spike gun growing from its nose, four strong legs, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/strider/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7424
+  },
+  {
+   "name": "menace-strider-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a long armoured alien beetle with a drill-tipped spike gun growing from its nose, four strong legs, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/strider/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 7455
+  },
+  {
+   "name": "menace-bulwark-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a squat alien crab-tank with a tall shield crest on its back, six stout legs and tusks, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/bulwark/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7486
+  },
+  {
+   "name": "menace-bulwark-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a squat alien crab-tank with a tall shield crest on its back, six stout legs and tusks, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/bulwark/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7517
+  },
+  {
+   "name": "menace-bulwark-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a squat alien crab-tank with a tall shield crest on its back, six stout legs and tusks, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/bulwark/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 7548
+  },
+  {
+   "name": "menace-hornet-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a giant alien sand wasp flying, a long segmented abdomen, four amber wings, a long stinger in front, dangling legs, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/hornet/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7579
+  },
+  {
+   "name": "menace-hornet-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a giant alien sand wasp flying, a long segmented abdomen, four amber wings, a long stinger in front, dangling legs, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/hornet/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7610
+  },
+  {
+   "name": "menace-hornet-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a giant alien sand wasp flying, a long segmented abdomen, four amber wings, a long stinger in front, dangling legs, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/hornet/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 7641
+  },
+  {
+   "name": "menace-wyvern-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a flying alien sky ray with bat wings, a long neck and tail and a plated back, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/wyvern/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7672
+  },
+  {
+   "name": "menace-wyvern-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a flying alien sky ray with bat wings, a long neck and tail and a plated back, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/wyvern/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7703
+  },
+  {
+   "name": "menace-wyvern-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a flying alien sky ray with bat wings, a long neck and tail and a plated back, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/wyvern/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 7734
+  },
+  {
+   "name": "menace-leech-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a ringed alien sand worm rearing up, a round magenta-lit mouth full of teeth, no legs, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/leech/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7765
+  },
+  {
+   "name": "menace-leech-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a ringed alien sand worm rearing up, a round magenta-lit mouth full of teeth, no legs, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/leech/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7796
+  },
+  {
+   "name": "menace-leech-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a ringed alien sand worm rearing up, a round magenta-lit mouth full of teeth, no legs, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/leech/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 7827
+  },
+  {
+   "name": "menace-mender-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an egg-shaped alien healer on long thin legs, holding a glowing magenta orb under its face, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/mender/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7858
+  },
+  {
+   "name": "menace-mender-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an egg-shaped alien healer on long thin legs, holding a glowing magenta orb under its face, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/mender/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7889
+  },
+  {
+   "name": "menace-mender-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an egg-shaped alien healer on long thin legs, holding a glowing magenta orb under its face, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/mender/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 7920
+  },
+  {
+   "name": "menace-crawler-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an alien siege beetle carrying a long bronze cannon on its back, the muzzle glowing, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/crawler/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 7951
+  },
+  {
+   "name": "menace-crawler-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an alien siege beetle carrying a long bronze cannon on its back, the muzzle glowing, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/crawler/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 7982
+  },
+  {
+   "name": "menace-crawler-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an alien siege beetle carrying a long bronze cannon on its back, the muzzle glowing, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/crawler/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 8013
+  },
+  {
+   "name": "menace-brood-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a broad alien mother beetle with a cluster of glowing magenta eggs on its back, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/brood/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 8044
+  },
+  {
+   "name": "menace-brood-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a broad alien mother beetle with a cluster of glowing magenta eggs on its back, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/brood/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 8075
+  },
+  {
+   "name": "menace-brood-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a broad alien mother beetle with a cluster of glowing magenta eggs on its back, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/brood/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 8106
+  },
+  {
+   "name": "menace-juggernaut-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a giant alien pill-bug wrapped in riveted steel armour plates, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/juggernaut/walk_01_0.png",
+   "denoise": 0.55,
+   "seed": 8137
+  },
+  {
+   "name": "menace-juggernaut-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a giant alien pill-bug wrapped in riveted steel armour plates, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/juggernaut/walk_01_0.png",
+   "denoise": 0.63,
+   "seed": 8168
+  },
+  {
+   "name": "menace-juggernaut-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a giant alien pill-bug wrapped in riveted steel armour plates, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/juggernaut/walk_01_0.png",
+   "denoise": 0.71,
+   "seed": 8199
+  },
+  {
+   "name": "menace-ravager-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a mantis-like alien hunter standing tall on four legs, two scythe arms raised, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/ravager/walk_02_0.png",
+   "denoise": 0.55,
+   "seed": 8230
+  },
+  {
+   "name": "menace-ravager-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a mantis-like alien hunter standing tall on four legs, two scythe arms raised, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/ravager/walk_02_0.png",
+   "denoise": 0.63,
+   "seed": 8261
+  },
+  {
+   "name": "menace-ravager-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a mantis-like alien hunter standing tall on four legs, two scythe arms raised, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/ravager/walk_02_0.png",
+   "denoise": 0.71,
+   "seed": 8292
+  },
+  {
+   "name": "menace-colossus-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an enormous alien walking fortress, a ridged shell with one huge glowing red eye, four massive legs and front claws, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/colossus/walk_01_0.png",
+   "denoise": 0.55,
+   "seed": 8323
+  },
+  {
+   "name": "menace-colossus-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an enormous alien walking fortress, a ridged shell with one huge glowing red eye, four massive legs and front claws, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/colossus/walk_01_0.png",
+   "denoise": 0.63,
+   "seed": 8354
+  },
+  {
+   "name": "menace-colossus-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, an enormous alien walking fortress, a ridged shell with one huge glowing red eye, four massive legs and front claws, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/colossus/walk_01_0.png",
+   "denoise": 0.71,
+   "seed": 8385
+  },
+  {
+   "name": "menace-behemoth-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a plated alien war-beast with tusks and a glowing magenta maw, four pillar legs, more menacing: sharper spikes and barbs, cruel serrated mandibles, eyes glowing bright red",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/behemoth/walk_01_0.png",
+   "denoise": 0.55,
+   "seed": 8416
+  },
+  {
+   "name": "menace-behemoth-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a plated alien war-beast with tusks and a glowing magenta maw, four pillar legs, far more menacing and scary: jagged spikes along its back, scarred cracked armour, dripping jaws full of fangs, burning red eyes",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/behemoth/walk_01_0.png",
+   "denoise": 0.63,
+   "seed": 8447
+  },
+  {
+   "name": "menace-behemoth-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game creature:1.3), same pose and same body as the reference, stylised game art, clean shapes, tan and red-brown chitin, magenta glow, seen from above at a three-quarter angle walking toward the lower right, (isolated on a plain white background:1.2), whole creature in view, no shadow, a plated alien war-beast with tusks and a glowing magenta maw, four pillar legs, a nightmare version, terrifying: long hooked spikes and bone blades, torn scarred armour, open jaws dripping with venom, several burning red eyes, darker chitin",
+   "negative": "text, watermark, frame, border, cropped, cut off, multiple creatures, human, person, background scenery, landscape, floor, cast shadow, blurry, cartoon, cute, friendly",
+   "init": "art-incoming/blender/behemoth/walk_01_0.png",
+   "denoise": 0.71,
+   "seed": 8478
+  }
+ ]
+}

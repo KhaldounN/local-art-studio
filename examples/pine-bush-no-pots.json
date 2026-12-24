@@ -1,0 +1,15 @@
+{
+  "project": "khal-amity",
+  "title": "Pine 43 and bush 43, without flower pots",
+  "mode": "single",
+  "models": ["dreamshaper"],
+  "style": "sprite-on-white",
+  "items": [
+    {"name": "pick-pine-43", "kind": "sprite", "init": "public/assets/sprites-png/tree-pine.png", "denoise": 0.66, "seed": 8101,
+     "prompt": "(one single round barrel cactus growing straight out of the sand:1.4), ribbed green dome top with small spines and a ring of pink flowers",
+     "negative": "pot, flower pot, planter, vase, bowl, container, several plants, group, scattered"},
+    {"name": "pick-bush-43", "kind": "sprite", "init": "public/assets/sprites-png/bush-1.png", "denoise": 0.66, "seed": 8202,
+     "prompt": "(one single dry desert scrub bush growing straight out of the sand:1.4), a round tangle of dusty sage-green and straw-yellow twigs with small grey-green leaves",
+     "negative": "pot, flower pot, planter, vase, bowl, container, succulent, several plants, group, scattered"}
+  ]
+}

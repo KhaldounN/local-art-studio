@@ -1,0 +1,7 @@
+# Text files are stored with LF in the repository. Windows batch files must have CRLF on disk, or cmd misreads them.
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary

@@ -1,0 +1,213 @@
+{
+ "project": "khal-amity",
+ "title": "Army redraws round 2: sci-fi and grimdark gothic, 5 each of the soldier and the tank",
+ "mode": "single",
+ "models": [
+  "dreamshaper"
+ ],
+ "count": 1,
+ "style": "iso-plain",
+ "retries": 2,
+ "items": [
+  {
+   "name": "redraw-rifle-scifi-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) raccoon space trooper standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, sleek white and gunmetal power armour with glowing cyan seams, an open visor helmet, holding a futuristic plasma rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.62,
+   "seed": 16100
+  },
+  {
+   "name": "redraw-rifle-scifi-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) raccoon space trooper standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, sleek white and gunmetal power armour with glowing cyan seams, an open visor helmet, holding a futuristic plasma rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.68,
+   "seed": 16159
+  },
+  {
+   "name": "redraw-rifle-scifi-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) raccoon space trooper standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, sleek white and gunmetal power armour with glowing cyan seams, an open visor helmet, holding a futuristic plasma rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.74,
+   "seed": 16218
+  },
+  {
+   "name": "redraw-rifle-scifi-4",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) raccoon space trooper standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, sleek white and gunmetal power armour with glowing cyan seams, an open visor helmet, holding a futuristic plasma rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.8,
+   "seed": 16277
+  },
+  {
+   "name": "redraw-rifle-scifi-5",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) raccoon space trooper standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, sleek white and gunmetal power armour with glowing cyan seams, an open visor helmet, holding a futuristic plasma rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.86,
+   "seed": 16336
+  },
+  {
+   "name": "redraw-tank-scifi-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) futuristic hover tank: a sleek angular armoured hull floating on glowing cyan hover pads, a turret with a long twin rail cannon, white and gunmetal plates, cyan light strips",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.62,
+   "seed": 16395
+  },
+  {
+   "name": "redraw-tank-scifi-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) futuristic hover tank: a sleek angular armoured hull floating on glowing cyan hover pads, a turret with a long twin rail cannon, white and gunmetal plates, cyan light strips",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.68,
+   "seed": 16454
+  },
+  {
+   "name": "redraw-tank-scifi-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) futuristic hover tank: a sleek angular armoured hull floating on glowing cyan hover pads, a turret with a long twin rail cannon, white and gunmetal plates, cyan light strips",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.74,
+   "seed": 16513
+  },
+  {
+   "name": "redraw-tank-scifi-4",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) futuristic hover tank: a sleek angular armoured hull floating on glowing cyan hover pads, a turret with a long twin rail cannon, white and gunmetal plates, cyan light strips",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.8,
+   "seed": 16572
+  },
+  {
+   "name": "redraw-tank-scifi-5",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (sci-fi:1.3) futuristic hover tank: a sleek angular armoured hull floating on glowing cyan hover pads, a turret with a long twin rail cannon, white and gunmetal plates, cyan light strips",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.86,
+   "seed": 16631
+  },
+  {
+   "name": "redraw-rifle-gothic-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) raccoon war soldier standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, massive ornate battle-worn power armour with gothic arched shoulder plates, brass trim, a torn red cloth banner and purity-seal ribbons, holding a heavy bolt rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.62,
+   "seed": 16690
+  },
+  {
+   "name": "redraw-rifle-gothic-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) raccoon war soldier standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, massive ornate battle-worn power armour with gothic arched shoulder plates, brass trim, a torn red cloth banner and purity-seal ribbons, holding a heavy bolt rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.68,
+   "seed": 16749
+  },
+  {
+   "name": "redraw-rifle-gothic-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) raccoon war soldier standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, massive ornate battle-worn power armour with gothic arched shoulder plates, brass trim, a torn red cloth banner and purity-seal ribbons, holding a heavy bolt rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.74,
+   "seed": 16808
+  },
+  {
+   "name": "redraw-rifle-gothic-4",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) raccoon war soldier standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, massive ornate battle-worn power armour with gothic arched shoulder plates, brass trim, a torn red cloth banner and purity-seal ribbons, holding a heavy bolt rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.8,
+   "seed": 16867
+  },
+  {
+   "name": "redraw-rifle-gothic-5",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) raccoon war soldier standing, a real raccoon with a striped ringed tail, a black eye mask and grey fur, the raccoon face clearly visible, massive ornate battle-worn power armour with gothic arched shoulder plates, brass trim, a torn red cloth banner and purity-seal ribbons, holding a heavy bolt rifle",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, human face, person, dog, cat, bear, skull face",
+   "init": "art-incoming/sd/init/unit-rifle.png",
+   "denoise": 0.86,
+   "seed": 16926
+  },
+  {
+   "name": "redraw-tank-gothic-1",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) heavy battle tank like a fortress: a tall boxy riveted hull with gothic arches, brass trim and buttresses, thick tracks along the sides, a heavy turret cannon, battle damage, torn red banners",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.62,
+   "seed": 16985
+  },
+  {
+   "name": "redraw-tank-gothic-2",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) heavy battle tank like a fortress: a tall boxy riveted hull with gothic arches, brass trim and buttresses, thick tracks along the sides, a heavy turret cannon, battle damage, torn red banners",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.68,
+   "seed": 17044
+  },
+  {
+   "name": "redraw-tank-gothic-3",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) heavy battle tank like a fortress: a tall boxy riveted hull with gothic arches, brass trim and buttresses, thick tracks along the sides, a heavy turret cannon, battle damage, torn red banners",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.74,
+   "seed": 17103
+  },
+  {
+   "name": "redraw-tank-gothic-4",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) heavy battle tank like a fortress: a tall boxy riveted hull with gothic arches, brass trim and buttresses, thick tracks along the sides, a heavy turret cannon, battle damage, torn red banners",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.8,
+   "seed": 17162
+  },
+  {
+   "name": "redraw-tank-gothic-5",
+   "kind": "sprite",
+   "big": true,
+   "prompt": "(3D rendered video game art:1.3), strategy game unit, clean readable shapes, rich detail, seen from above at a three-quarter angle, (isolated on a plain white background:1.2), the whole thing in view, no shadow, (grimdark gothic sci-fi:1.3) heavy battle tank like a fortress: a tall boxy riveted hull with gothic arches, brass trim and buttresses, thick tracks along the sides, a heavy turret cannon, battle damage, torn red banners",
+   "negative": "text, letters, words, logo, emblem, watermark, frame, border, cropped, cut off, several objects, background scenery, landscape, floor, cast shadow, blurry, photo, person, animal, car, truck, wheels",
+   "init": "art-incoming/sd/init/unit-tank.png",
+   "denoise": 0.86,
+   "seed": 17221
+  }
+ ]
+}

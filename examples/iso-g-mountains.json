@@ -1,0 +1,76 @@
+{
+ "project": "khal-amity",
+ "title": "Diamond view: 8 sand-coloured mountain rocks (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-mountain-1",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16100,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a tall flat-topped sandstone mesa mountain with steep layered cliffs, like Wadi Rum, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  },
+  {
+   "name": "pick-mountain-2",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16101,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. twin rounded sandstone mountain peaks joined by a saddle, weathered and wind-carved, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  },
+  {
+   "name": "pick-mountain-3",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16102,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a natural sandstone rock arch mountain with a hole through it, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  },
+  {
+   "name": "pick-mountain-4",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16103,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a long low sandstone mountain ridge with cracked slopes and fallen boulders at its foot, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  },
+  {
+   "name": "pick-mountain-5",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16104,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a sheer sandstone cliff mountain with vertical grooves and a sloping scree base, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  },
+  {
+   "name": "pick-mountain-6",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16105,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a cluster of rounded sandstone dome mountains, soft melted-looking shapes, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  },
+  {
+   "name": "pick-mountain-7",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16106,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a group of jagged sandstone mountain spires pointing up, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  },
+  {
+   "name": "pick-mountain-8",
+   "kind": "sprite",
+   "big": true,
+   "size": 1024,
+   "seed": 16107,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. a wide layered sandstone butte with striped rock bands, in the same warm tan desert sand colours as the ground around it (pale ochre, dusty beige, soft orange). seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner, three-quarter isometric view. one single object, the whole thing in view, centred, isolated on a plain pure white background, standing on bare ground with nothing under it, no tile, no platform, no shadow"
+  }
+ ]
+}

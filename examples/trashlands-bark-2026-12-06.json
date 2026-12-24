@@ -1,0 +1,18 @@
+{
+ "project": "trash-yard",
+ "title": "Trashlands: seamless bark textures for the dead trees (owner 2026-12-06: give trees texture, use the local studio)",
+ "mode": "single",
+ "models": ["klein"],
+ "count": 2,
+ "retries": 1,
+ "items": [
+  {"name": "bark-grey-klein", "kind": "tile", "size": 1024, "seed": 61301,
+   "prompt": "A flat bark texture seen straight on, evenly lit with no shadows: the bark of a long-dead tree, weathered dry grey-brown bark with deep vertical cracks and long ridges running from the top of the picture to the bottom, flaking edges, dust in the grooves, muted colours, the same detail everywhere across the picture."},
+  {"name": "bark-charred-klein", "kind": "tile", "size": 1024, "seed": 61302,
+   "prompt": "A flat bark texture seen straight on, evenly lit with no shadows: burnt dead tree bark, charred dark grey and black bark split into blocky vertical plates with ash-grey edges and a few dull brown patches, long cracks running from the top of the picture to the bottom, matte and dusty, the same detail everywhere across the picture."},
+  {"name": "bark-bleached-klein", "kind": "tile", "size": 1024, "seed": 61303,
+   "prompt": "A flat wood texture seen straight on, evenly lit with no shadows: bleached bare wood of a dead tree with the bark worn away, pale silver-grey weathered wood with fine wavy grain lines running from the top of the picture to the bottom, thin dark cracks and a few small knots, the same detail everywhere across the picture."},
+  {"name": "bark-lichen-klein", "kind": "tile", "size": 1024, "seed": 61304,
+   "prompt": "A flat bark texture seen straight on, evenly lit with no shadows: old dead tree bark, rough brown-grey bark with long vertical furrows from the top of the picture to the bottom, small pale grey-green lichen patches and dry moss in the cracks, dusty and faded, the same detail everywhere across the picture."}
+ ]
+}

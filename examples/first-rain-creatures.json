@@ -1,0 +1,115 @@
+{
+ "project": "khal-amity",
+ "title": "First Rain story show: 13 creature portraits (DreamShaper)",
+ "mode": "single",
+ "models": [
+  "dreamshaper"
+ ],
+ "retries": 0,
+ "items": [
+  {
+   "name": "beast-dustmite",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a small fast six-legged hive creature the size of a dog, thin clawed legs, low body",
+   "seed": 9500
+  },
+  {
+   "name": "beast-dust-walker",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a medium four-legged walker creature with a glowing orange spitting tube growing from its back",
+   "seed": 9501
+  },
+  {
+   "name": "beast-sand-wasp",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a flying hive creature with four torn membrane wings spread wide and a barbed tail, orange glow",
+   "seed": 9502
+  },
+  {
+   "name": "beast-saltback",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a large wide armoured tank-beast covered in white crusted plates of old salt, a massive shield plate over its head",
+   "seed": 9503
+  },
+  {
+   "name": "beast-sapper",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a long segmented burrowing worm creature with a round mouth of drill teeth, magenta glow, half buried in sand",
+   "seed": 9504
+  },
+  {
+   "name": "beast-water-carrier",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a slender four-legged creature carrying a glowing green orb of water inside a translucent body",
+   "seed": 9505
+  },
+  {
+   "name": "beast-brood-sac",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a bloated slow creature carrying a cluster of glowing pink egg sacs on its back, six legs",
+   "seed": 9506
+  },
+  {
+   "name": "beast-spitter",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a low wide creature on eight short legs with a long acid tube on its back dripping green acid",
+   "seed": 9507
+  },
+  {
+   "name": "beast-rockhide",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a huge walking fortress creature, its back covered in thick overlapping steel-grey armour plates, some cracked",
+   "seed": 9508
+  },
+  {
+   "name": "beast-sand-hound",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a fast lean armoured hunter creature with two long scything blade arms and a spiked back, orange-red glow",
+   "seed": 9509
+  },
+  {
+   "name": "beast-sky-ray",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a huge armoured flying creature shaped like a manta ray with leathery wings spread wide, flying in a dusky sky",
+   "seed": 9510
+  },
+  {
+   "name": "beast-deep-drinker",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "an enormous guardian creature, massive armoured body swollen with water, four thick legs, huge jaws, glowing crimson core in its back",
+   "seed": 9511
+  },
+  {
+   "name": "beast-dune-crusher",
+   "kind": "scene",
+   "size": 1024,
+   "style": "creature",
+   "prompt": "a huge hulking siege creature, a wall of bone armour plates, massive tusks and a glowing purple-crimson mouth",
+   "seed": 9512
+  }
+ ]
+}

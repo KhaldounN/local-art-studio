@@ -1,0 +1,44 @@
+{
+ "project": "khal-amity",
+ "title": "Missile Launcher as an underground hatch: closed + open sheets (looks 93-96) (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "pick-silo-93",
+   "kind": "scene",
+   "big": true,
+   "size": 1024,
+   "seed": 17100,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A sprite sheet of the SAME military missile launcher drawn twice, side by side, with empty white space between them: an underground missile hatch set flush into the desert sand, a square armoured steel frame with steel-teal plates, hazard stripes and small cyan lights around the edge. LEFT: the two heavy blast doors are CLOSED flat. RIGHT: the same hatch with its two blast doors swung OPEN upward like wings, a glowing shaft below and the white nose of a rocket rising out of it with a little smoke. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner. isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "pick-silo-94",
+   "kind": "scene",
+   "big": true,
+   "size": 1024,
+   "seed": 17101,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A sprite sheet of the SAME military missile launcher drawn twice, side by side, with empty white space between them: an underground missile hatch set flush into the desert sand, a square armoured steel frame with steel-teal plates, hazard stripes and small cyan lights around the edge. LEFT: the two heavy blast doors are CLOSED flat. RIGHT: the same hatch with its two blast doors swung OPEN upward like wings, a glowing shaft below and the white nose of a rocket rising out of it with a little smoke. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner. isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "pick-silo-95",
+   "kind": "scene",
+   "big": true,
+   "size": 1024,
+   "seed": 17102,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A sprite sheet of the SAME military missile launcher drawn twice, side by side, with empty white space between them: an underground missile hatch set flush into the desert sand, a square armoured steel frame with steel-teal plates, hazard stripes and small cyan lights around the edge. LEFT: the two heavy blast doors are CLOSED flat. RIGHT: the same hatch with its two blast doors swung OPEN upward like wings, a glowing shaft below and the white nose of a rocket rising out of it with a little smoke. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner. isolated on a plain pure white background, no shadow"
+  },
+  {
+   "name": "pick-silo-96",
+   "kind": "scene",
+   "big": true,
+   "size": 1024,
+   "seed": 17103,
+   "prompt": "2D hand-painted video game sprite art, crisp clean shapes, bold readable silhouette, rich colour, lit by bright desert sun from the upper left, soft shading. A sprite sheet of the SAME military missile launcher drawn twice, side by side, with empty white space between them: an underground missile hatch set flush into the desert sand, a square armoured steel frame with steel-teal plates, hazard stripes and small cyan lights around the edge. LEFT: the two heavy blast doors are CLOSED flat. RIGHT: the same hatch with its two blast doors swung OPEN upward like wings, a glowing shaft below and the white nose of a rocket rising out of it with a little smoke. seen from above at a classic isometric real-time strategy game angle, the camera about 30 degrees above the ground looking down at the front corner. isolated on a plain pure white background, no shadow"
+  }
+ ]
+}

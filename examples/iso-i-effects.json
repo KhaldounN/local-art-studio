@@ -1,0 +1,502 @@
+{
+ "project": "khal-amity",
+ "title": "Effects: 2 new looks of every effect (klein)",
+ "mode": "single",
+ "models": [
+  "klein"
+ ],
+ "style": "iso-plain",
+ "retries": 1,
+ "items": [
+  {
+   "name": "vfx-muzzle-gatling-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16300,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a bright yellow-white star-shaped gatling gun muzzle flash pointing right, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-muzzle-gatling-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16301,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a bright yellow-white star-shaped gatling gun muzzle flash pointing right, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-muzzle-mortar-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16302,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a short wide burst of orange fire and grey smoke puffs from a mortar tube, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-muzzle-mortar-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16303,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a short wide burst of orange fire and grey smoke puffs from a mortar tube, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-lance-charge-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16304,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing cyan and magenta energy orb charging up, sparks spiralling inward, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-lance-charge-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16305,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing cyan and magenta energy orb charging up, sparks spiralling inward, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-lance-beam-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16306,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin straight horizontal cyan energy laser beam across the middle with a white-hot core, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-lance-beam-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16307,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin straight horizontal cyan energy laser beam across the middle with a white-hot core, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-lance-impact-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16308,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a cyan energy impact flash with crackling sparks and a ring, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-lance-impact-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16309,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a cyan energy impact flash with crackling sparks and a ring, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-hit-spark-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16310,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small burst of bright yellow-white metal sparks, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-hit-spark-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16311,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small burst of bright yellow-white metal sparks, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-hit-chitin-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16312,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small splash of crimson alien ichor and chitin shards, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-hit-chitin-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16313,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small splash of crimson alien ichor and chitin shards, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-explosion-small-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16314,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small round orange fireball explosion with debris, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-explosion-small-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16315,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a small round orange fireball explosion with debris, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-explosion-large-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16316,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big round fiery orange and yellow explosion with flying debris and smoke, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-explosion-large-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16317,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big round fiery orange and yellow explosion with flying debris and smoke, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-mortar-impact-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16318,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a ground blast of orange fire with flying dirt clods and dust, seen from above, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-mortar-impact-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16319,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a ground blast of orange fire with flying dirt clods and dust, seen from above, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-death-sprawl-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16320,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. an alien monster bursting apart, a splash of crimson ichor and bone shards flying outward, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-death-sprawl-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16321,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. an alien monster bursting apart, a splash of crimson ichor and bone shards flying outward, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-building-destroyed-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16322,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big explosion of a sci-fi building, flying steel hull plates and a cyan electric power discharge, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-building-destroyed-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16323,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big explosion of a sci-fi building, flying steel hull plates and a cyan electric power discharge, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-build-place-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16324,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a cyan glowing hologram construction grid square with scan lines and corner brackets, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-build-place-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16325,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a cyan glowing hologram construction grid square with scan lines and corner brackets, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-upgrade-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16326,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a golden rising upgrade glow with sparkles and chevron arrows pointing up, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-upgrade-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16327,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a golden rising upgrade glow with sparkles and chevron arrows pointing up, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-ore-collect-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16328,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. glowing amber ore crystal chunks lifting up with a soft golden glow, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-ore-collect-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16329,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. glowing amber ore crystal chunks lifting up with a soft golden glow, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-reactor-pulse-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16330,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a round green energy pulse ring radiating outward from a glowing core, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-reactor-pulse-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16331,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a round green energy pulse ring radiating outward from a glowing core, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-power-link-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16332,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin horizontal crackling cyan electric arc across the middle, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-power-link-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16333,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin horizontal crackling cyan electric arc across the middle, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-architect-beam-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16334,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin horizontal cyan construction ray beam with small light particles across the middle, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-architect-beam-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16335,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin horizontal cyan construction ray beam with small light particles across the middle, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-repair-sparks-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16336,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. bright welding sparks and a small cyan repair glow, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-repair-sparks-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16337,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. bright welding sparks and a small cyan repair glow, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-radar-ping-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16338,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin round cyan radar ping ring expanding outward, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-radar-ping-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16339,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin round cyan radar ping ring expanding outward, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-select-ring-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16340,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing green selection ring circle on the ground, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-select-ring-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16341,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing green selection ring circle on the ground, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-target-lock-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16342,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a red targeting reticle crosshair circle with four brackets, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-target-lock-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16343,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a red targeting reticle crosshair circle with four brackets, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-range-ring-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16344,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin dashed cyan range circle, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-range-ring-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16345,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a thin dashed cyan range circle, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-rally-marker-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16346,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a cyan move-order marker arrow pointing down at a small ring, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-rally-marker-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16347,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a cyan move-order marker arrow pointing down at a small ring, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-enemy-spawn-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16348,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson and purple alien rift tearing open in a circle, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-enemy-spawn-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16349,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson and purple alien rift tearing open in a circle, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-core-shield-hit-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16350,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a curved shimmering cyan hexagon energy shield ripple, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-core-shield-hit-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16351,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a curved shimmering cyan hexagon energy shield ripple, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-leech-burrow-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16352,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. dirt and rocks bursting out of a hole in the ground as a worm burrows, purple glow, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-leech-burrow-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16353,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. dirt and rocks bursting out of a hole in the ground as a worm burrows, purple glow, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "vfx-colossus-stomp-8",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16354,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a round shockwave of dust and cracked ground from a giant footstep, seen from above, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "vfx-colossus-stomp-9",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16355,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a round shockwave of dust and cracked ground from a giant footstep, seen from above, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "pick-explosion-69",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16356,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big round fireball explosion with flames curling outward, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "pick-explosion-70",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16357,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a big round fireball explosion with flames curling outward, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "pick-smoke-69",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16358,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a soft round puff of grey smoke, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "pick-smoke-70",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16359,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a soft round puff of grey smoke, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "pick-muzzle-69",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16360,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a bright star-shaped gun muzzle flash pointing to the right, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "pick-muzzle-70",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16361,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a bright star-shaped gun muzzle flash pointing to the right, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "pick-plasma-69",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16362,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson alien plasma ball with a bright core, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "pick-plasma-70",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16363,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson alien plasma ball with a bright core, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "pick-alien-death-69",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16364,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a violent burst splash of glowing crimson alien blood and bone shards flying outward, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "pick-alien-death-70",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16365,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a violent burst splash of glowing crimson alien blood and bone shards flying outward, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "pick-spawn-69",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16366,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson and purple alien rift tearing open in a circle, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "pick-spawn-70",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16367,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a glowing crimson and purple alien rift tearing open in a circle, a more detailed, more energetic take with extra sparkle"
+  },
+  {
+   "name": "pick-shield-69",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16368,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a curved arc of shimmering cyan hexagonal energy shield ripple, a bolder, chunkier, more stylised take"
+  },
+  {
+   "name": "pick-shield-70",
+   "kind": "fx",
+   "size": 512,
+   "seed": 16369,
+   "prompt": "2D hand-painted video game visual effect, crisp clean bold glowing shapes, rich bright colour, on a plain pure black background, centred, the whole effect in view, nothing else in the picture. a curved arc of shimmering cyan hexagonal energy shield ripple, a more detailed, more energetic take with extra sparkle"
+  }
+ ]
+}

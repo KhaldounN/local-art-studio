@@ -1,0 +1,11 @@
+# The studio's Python libraries. Install them into the studio's own environment:
+#   python -m venv .venv
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+# (The web page alone needs none of these; the runner, which does the drawing, needs them.)
+pillow>=11.0
+numpy>=2.1
+scipy>=1.14
+psutil>=6.0
+# only for the optional "right animal?" check (studio/animal.py)
+onnxruntime>=1.20
+tokenizers>=0.20
