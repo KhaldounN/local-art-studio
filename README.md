@@ -53,50 +53,53 @@ You need:
 
 - **Windows** 10 or 11. The studio does not run on Linux or macOS today.
 - An **NVIDIA graphics card** with 6 GB of memory or more, and about 16 GB of RAM.
-- About **40 GB of free disk space** (ComfyUI plus about 28 GB of models).
-- **[Python](https://www.python.org/downloads/) 3** (I use 3.13) and **[Git](https://git-scm.com/)**.
-- The **Windows portable build of [ComfyUI](https://github.com/Comfy-Org/ComfyUI)**, a recent version. The studio
-  uses ComfyUI's built-in FLUX.2 and background-removal nodes, which older versions do not have. Unpack it and start
-  it once with its own `run_nvidia_gpu.bat` to see that it works, then close it.
+- **Free disk space**: about 20 GB for the starter set (one model), about 40 GB for all four models.
+- An internet connection for the install. After that the studio works offline.
 
-Then, in a Command Prompt:
+You do **not** need to install Python, Git or ComfyUI first. The installer brings its own.
 
-```bat
-git clone https://github.com/KhaldounN/local-art-studio.git
-cd local-art-studio
+Three steps:
 
-rem 1. The studio's own Python environment
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
+1. **Get the studio.** On this page press the green **Code** button, then **Download ZIP**, and unpack it. Use a
+   short folder on a drive with enough space, for example `D:\local-art-studio`.
+   (If you use Git: `git clone https://github.com/KhaldounN/local-art-studio.git`.)
+2. **Double-click `install.bat`.** It asks one question (the starter model, or all four) and then downloads
+   everything **into the studio folder**: ComfyUI (the drawing engine, about 8 GB), the Python libraries and the
+   models. This takes a while. If it is interrupted, run it again: it carries on where it stopped.
+3. **Double-click `open-studio.bat`.** Your browser opens the studio's page. Choose the **Demo** project, write a
+   prompt, press **Add to queue**, then **Start drawing**. The pictures are saved in `demo-output/`.
 
-rem 2. Tell the studio where ComfyUI is (the folder that holds "python_embeded" and "ComfyUI")
-setx COMFYUI_DIR "D:\ComfyUI_windows_portable"
+**Everything stays in one folder.** Nothing is installed anywhere else on your computer and nothing is added to
+Windows. To move the studio, move the folder. To remove it, delete the folder.
 
-rem 3. Download the models (about 28 GB; safe to stop and run again, it resumes)
-setup\download-models.bat "D:\ComfyUI_windows_portable"
+**More models later:** run `install.bat` again and choose "All four models". It only downloads what is missing.
 
-rem 4. Open the web page
-open-studio.bat
-```
-
-`setx` only reaches windows you open afterwards, so close the Command Prompt after step 3 and start
-`open-studio.bat` with a double-click. `studio.py comfy` prints the ComfyUI folder the studio is using, and
-`studio.py models` shows which models are installed.
-
-On the web page choose the **Demo** project, write a prompt, press **Add to queue**, then **Start drawing**. The
-pictures are saved in `demo-output/`. You can also queue the ready-made test:
-`.venv\Scripts\python.exe studio.py add examples\demo-smoke-test.json`.
-
-**How long does it take?** On my GTX 1660 Ti the first test took between 225 and 458 seconds for each 1024 pixel
-picture, with one picture per model, so that includes loading each model. A newer card is much faster. Smaller
+**How long does a picture take?** On my GTX 1660 Ti the first test took between 225 and 458 seconds for each 1024
+pixel picture, with one picture per model, so that includes loading each model. A newer card is much faster. Smaller
 pictures (768 or 512 pixels) are faster too.
 
-**Good to know:** the studio starts ComfyUI by itself, and it may close and restart ComfyUI to free memory. Do not
-use the same ComfyUI for other work while the runner is drawing.
+**Good to know:** the studio starts ComfyUI by itself, and it may close and restart ComfyUI to free memory.
+
+### If you already have ComfyUI
+
+You can use your own copy instead of downloading a second one. It must be the **Windows portable build**, a recent
+version (the studio uses ComfyUI's built-in FLUX.2 and background-removal nodes). Open a Command Prompt in the
+studio folder and run:
+
+```bat
+install.bat -ComfyDir "D:\ComfyUI_windows_portable"
+```
+
+The installer then adds the GGUF loader, the Python libraries and the models to that ComfyUI, and writes its folder
+into `comfyui-folder.txt` so the studio finds it. Do not use that ComfyUI for other work while the runner is drawing.
+
+Other options: `install.bat -Models starter`, `-Models all` or `-Models none` (no question asked), and `-Yes`
+(no questions at all). `studio comfy` prints the ComfyUI folder the studio is using, and `studio models` shows which
+models are installed.
 
 ## The web page
 
-Double-click **`open-studio.bat`** (or run `studio.py web`) and your browser opens `http://127.0.0.1:8765`.
+Double-click **`open-studio.bat`** (or run `studio web`) and your browser opens `http://127.0.0.1:8765`.
 
 1. **Choose a project.** The Demo project works at once and saves into `demo-output/`.
 2. **Give the request a title**, choose a mode and tick the models. A model that is not installed, or that may not be
@@ -194,7 +197,7 @@ script exists, and the runner reports progress to a private job monitor and paus
 
 ## Request files
 
-The web page writes these files for you. You can also write one by hand and queue it with `studio.py add`.
+The web page writes these files for you. You can also write one by hand and queue it with `studio add`.
 
 ```json
 {
@@ -264,26 +267,32 @@ Your own project files stay on your computer: Git ignores everything in `project
 The web page covers everyday use. The same things from the command line:
 
 ```
-.venv\Scripts\python.exe studio.py web                   open the web page (or open-studio.bat)
-.venv\Scripts\python.exe studio.py add <request.json>    check a request and queue it
-.venv\Scripts\python.exe studio.py run                   draw everything in the queue (or run-studio.bat)
-.venv\Scripts\python.exe studio.py status                what is running and what is queued
-.venv\Scripts\python.exe studio.py models                the models, installed or not, and their licences
-.venv\Scripts\python.exe studio.py page <id> <out.html>  one file showing a finished request (works offline)
-.venv\Scripts\python.exe studio.py find <name>           the catalogue record of a picture
-.venv\Scripts\python.exe studio.py comfy                 the ComfyUI folder the studio uses
-.venv\Scripts\python.exe -m unittest                     run the tests
+studio web                   open the web page (or open-studio.bat)
+studio add <request.json>    check a request and queue it
+studio run                   draw everything in the queue (or run-studio.bat)
+studio status                what is running and what is queued
+studio models                the models, installed or not, and their licences
+studio page <id> <out.html>  one file showing a finished request (works offline)
+studio find <name>           the catalogue record of a picture
+studio comfy                 the ComfyUI folder the studio uses
+python -m unittest           run the tests (any Python 3)
 ```
 
 ## Questions and problems
 
-**"ComfyUI was not found" or "ComfyUI did not start in time."** The studio looks for ComfyUI in the folder named by
-the environment variable `COMFYUI_DIR`. Run `studio.py comfy` to see which folder it uses. It must be the folder of
-the Windows portable build, the one that holds `python_embeded` and `ComfyUI`. After `setx COMFYUI_DIR "..."` open a
-new window. The first start of ComfyUI can be slow: start it once by hand to see that it works.
+**"The studio is not installed yet."** Double-click `install.bat`. If it stopped half way, run it again: it
+carries on where it stopped.
+
+**"ComfyUI was not found" or "ComfyUI did not start in time."** Run `studio comfy` to see which folder the studio
+uses. It looks, in this order, at the environment variable `COMFYUI_DIR`, at `ComfyUI_windows_portable` inside the
+studio folder (where `install.bat` puts it), and at the folder written in `comfyui-folder.txt`. The very first start
+of ComfyUI can be slow: if it did not start in time, press **Start drawing** once more.
+
+**The install fails while unpacking, or with a "path too long" message.** Move the studio to a short folder such as
+`D:\local-art-studio` and run `install.bat` again.
 
 **A model cannot be ticked.** The page says why under the model's name. "Not installed" means one of its files is
-missing: run `setup\download-models.bat` again (it only downloads what is missing). The other reason is the licence
+missing: run `install.bat` again and choose "All four models" (it only downloads what is missing). The other reason is the licence
 guard: the project says `"for_sale": true` and the model is marked "no selling".
 
 **The first picture is very slow.** Each model has to be loaded from the disk before its first picture, and that
@@ -292,8 +301,8 @@ are faster. A smaller size is faster too.
 
 **The cut-out looks rough, or the background is still there.** If BiRefNet is missing or fails, the studio uses a
 simple method instead: it removes the plain colour around the edge. That only works on a plain background. Check
-that `ComfyUI\models\background_removal\birefnet.safetensors` exists (the download script fetches it) and that your
-ComfyUI is recent enough to have the background-removal nodes.
+that `ComfyUI\models\background_removal\birefnet.safetensors` exists (`install.bat` fetches it) and, if you use
+your own ComfyUI, that it is recent enough to have the background-removal nodes.
 
 **A request is under "Could not run".** The runner refused it. Click it to see the reason, fix it and add it again.
 The file and the reason are in `requests/failed`.
@@ -312,9 +321,11 @@ carries on with the rest. A request that is still waiting can be cancelled on th
 - `projects/`: one file per game. `demo.json` is a starting point; your own files are not committed.
 - `examples/`: one request that works anywhere (`demo-smoke-test.json`), and real requests from my games to read.
   See [examples/README.md](examples/README.md).
-- `setup/`: the model download script.
+- `install.bat`, `open-studio.bat`, `run-studio.bat`, `studio.bat`: install, open the page, draw the queue, commands.
+- `setup/`: the installer and the model download script.
 - `tests/`: tests for the request and web-page logic.
 - `docs/`: the pictures in this README.
+- `ComfyUI_windows_portable/`: ComfyUI and the models, put there by `install.bat`. Not committed.
 - `requests/`, `logs/`, `demo-output/`: made when the studio runs. They are not committed.
 
 ## What may come next, and how to help

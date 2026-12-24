@@ -10,7 +10,7 @@ these points in mind:
 
 ## Before you send a change
 
-- Run the tests: `.venv\Scripts\python.exe -m unittest`. They need no graphics card and draw nothing.
+- Run the tests: `python -m unittest` (any Python 3). They need no graphics card and draw nothing.
 - Keep it simple. The web page uses only Python's standard library and plain JavaScript, with no build step. Please
   keep it that way.
 - Write messages and comments in plain, simple English. Many users are not native speakers.

@@ -6,7 +6,7 @@
 models to draw the same boulder (compare mode), so you can see that every model is installed and working.
 
 ```
-.venv\Scripts\python.exe studio.py add examples\demo-smoke-test.json
+studio add examples\demo-smoke-test.json
 run-studio.bat
 ```
 
