@@ -1,4 +1,4 @@
-# Local Art Studio
+# Local Art Studio ( games assets generation) 
 
 **Draw game art from text prompts on your own computer: a queue, four local AI image models, automatic checks, and a
 web page to run it all. No cloud, no account, no cost per picture.**
